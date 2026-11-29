@@ -30,7 +30,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 
 | 应用 | 简介 | 当前版本 | 最低系统 |
 | --- | --- | --- | --- |
-| Account Atlas | 记录邮箱和手机号绑定的各类账号 | `2.5` | iOS 17.0 |
+| Account Atlas | 记录邮箱和手机号绑定的各类账号 | `2.6` | iOS 17.0 |
 | Aidoku | Free and open source manga reader for iOS and iPadOS | `0.9` | iOS 15.0 |
 | AirCard-iOS | iOS 钱包卡面、锁屏密码键盘与墙纸主题工具 | `1.3.2` | iOS 27.0 |
 | AltStore | Sideload non-notarized apps with AltServer. | `2.3.1` | iOS 17.4 |
@@ -58,7 +58,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | DLiPA | Download, install and share App Store IPAs | `1.4` | iOS 13.0 |
 | Doer | A native iOS client for Linux.do | `1.8.8.1` | iOS 15.0 |
 | DolphiniOS | GameCube and Wii emulator for iOS/iPadOS | `5.0.0b6` | iOS 14.0 |
-| DouDuo | 原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad | `1.7.5` | iOS 26.0 |
+| DouDuo | 原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad | `2.0.0` | iOS 26.0 |
 | DukeX | Original Xbox emulation for iOS | `1.0.2` | iOS 16.0 |
 | Dusklight | A native port of a classic adventure | `2.0.3` | iOS 14.0 |
 | Dylix | iPhone / iPad 上的 AI 插件开发工作台 | `1.1.4` | iOS 15.0 |
@@ -69,9 +69,9 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Feather | On-device signing application | `2.9.0` | iOS 16.0 |
 | Fladder | A cross-platform Jellyfin frontend built on Flutter | `0.12.1` | iOS 15.0 |
 | GestaltX | MobileGestalt editor for iOS 27 with region-code tweaks and presets | `1.1.1` | iOS 26.0 |
-| Ghost Remote | Open terminals on your other iGhostVT devices | `1.6.41` | iOS 15.0 |
+| Ghost Remote | Open terminals on your other iGhostVT devices | `1.6.42` | iOS 15.0 |
 | GlobalRefresh | 基于 iOS 画中画的悬浮窗高刷辅助工具 | `1.1.2` | iOS 15.0 |
-| GuoDuo | 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad | `1.0.1` | iOS 18.4 |
+| GuoDuo | 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad | `1.1.0` | iOS 18.4 |
 | HermesEnabler | Enable Hermès Watch Faces on any Apple Watch | `1.0` | iOS 17.0 |
 | Husk | Android app launcher for iOS | `3.4` | iOS 16.4 |
 | iBuilder | Switch games, built on your iPhone | `0.1.8` | iOS 26.0 |
@@ -86,7 +86,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | KMusic | 基于 SwiftUI 的多源音乐聚合播放器 | `2.3.0` | iOS 14.0 |
 | Kumone | 原生 NetEase Cloud Music iOS 客户端（雲の音） | `0.3.38` | iOS 16.0 |
 | LightNovelShelf | 轻书架官方 Flutter 客户端 | `1.13.3` | iOS 15.0 |
-| LiLite | 轻盈顺滑的第三方哔哩哔哩客户端 | `1.0.47` | iOS 17.0 |
+| LiLite | 轻盈顺滑的第三方哔哩哔哩客户端 | `1.0.49` | iOS 17.0 |
 | LinuxRunner | Run ARM64 Linux apps and desktops on iOS | `1.0.1` | iOS 15.0 |
 | LiveContainer+SideStore | Run iOS apps without actually installing them! | `3.8.14` | iOS 15.0 |
 | LSX4 | Open-source PS4/PS5 emulator | `128.9934` | iOS 26.0 |
@@ -97,9 +97,9 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Melee-PC | Native port of Super Smash Bros. Melee | `0.4.2` | iOS 14.0 |
 | MeloX | 使用 SwiftUI 开发的网易云音乐第三方客户端 | `1.5.0` | iOS 26.0 |
 | MiniWatts | Battery, charging and thermal instrument | `1.7.0` | iOS 17.0 |
-| Mori | Client-side media downloader for 16 platforms | `4.6.1` | iOS 14.0 |
+| Mori | Client-side media downloader for 16 platforms | `4.7.0` | iOS 14.0 |
 | Mornye | Hi-res music player with downloads | `5.4.5` | iOS 16.0 |
-| MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.0.13` | iOS 17.0 |
+| MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.0.14` | iOS 17.0 |
 | MoviePilotLite | MoviePilot 移动端，基于 Flutter 实现 | `1.3.3` | iOS 15.0 |
 | Musly | Free Navidrome client & Subsonic music player | `2.0.3` | iOS 15.0 |
 | NusaNX | Convert Switch game containers into native iOS/iPadOS apps on device | `NusaNX-0.3` | iOS 15.0 |
@@ -140,7 +140,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | VRCM | Bring your VRChat social life to your phone | `1.1.6` | iOS 15.3 |
 | WQ Files | File manager for iOS 26 and 27 (worse_query) | `0.9.31` | iOS 26.0 |
 | WQGuard | iOS 沙盒越权检测与侧载 IPA 审查工具 | `1.3.6` | iOS 16.0 |
-| WQManager | 无需越狱的 App 数据备份与缓存清理工具 | `0.6.0` | iOS 26.0 |
+| WQManager | 无需越狱的 App 数据备份与缓存清理工具 | `0.6.1` | iOS 26.0 |
 | WQToolkit | File browser and maintenance panel for your own app containers | `1.0` | iOS 27.0 |
 | WrapPin | 本机虚拟定位与步行路线测试工具 | `1.0.27` | iOS 18.0 |
 | YouProEXTRA | YouTube mod with customizable tweaks | `21.33.6` | iOS 16.0 |

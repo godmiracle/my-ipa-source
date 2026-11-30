@@ -52,7 +52,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | cilicili | 使用 SwiftUI 开发的哔哩哔哩第三方客户端 | `1.1.8` | iOS 26.1 |
 | Cloudn | 网盘分享与短视频高速解析下载 | `1.4.2` | iOS 17.0 |
 | Coda | 多平台原生音乐客户端 | `0.1.4` | iOS 16.0 |
-| CoolapkDesktop | 非官方酷安第三方客户端 | `1.48.0` | iOS 14.0 |
+| CoolapkDesktop | 非官方酷安第三方客户端 | `1.49.0` | iOS 14.0 |
 | D2R Mobile | Play Diablo II: Resurrected on iPhone and iPad | `1.0` | iOS 26.0 |
 | Dartotsu | Multiplatform anime and manga tracking client | `1.2.2` | iOS 15.0 |
 | DLiPA | Download, install and share App Store IPAs | `1.4` | iOS 13.0 |
@@ -69,7 +69,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Feather | On-device signing application | `2.9.0` | iOS 16.0 |
 | Fladder | A cross-platform Jellyfin frontend built on Flutter | `0.12.1` | iOS 15.0 |
 | GestaltX | MobileGestalt editor for iOS 27 with region-code tweaks and presets | `1.1.1` | iOS 26.0 |
-| Ghost Remote | Open terminals on your other iGhostVT devices | `1.6.43-456` | iOS 15.0 |
+| Ghost Remote | Open terminals on your other iGhostVT devices | `1.6.43` | iOS 15.0 |
 | GlobalRefresh | 基于 iOS 画中画的悬浮窗高刷辅助工具 | `1.1.2` | iOS 15.0 |
 | GuoDuo | 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad | `1.1.1` | iOS 18.4 |
 | HermesEnabler | Enable Hermès Watch Faces on any Apple Watch | `1.0` | iOS 17.0 |
@@ -80,7 +80,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | iRAM+ | Enable Increased Memory Limit for sideloaded apps on device | `1.3.1` | iOS 16.0 |
 | Iridium | Experimental Windows-game runtime for iPhone and iPad | `0.2.0` | iOS 18.0 |
 | iTorrent | Torrent client for iOS | `2.2.0-1` | iOS 16.0 |
-| i短剧 | 免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 | `1.6b49` | iOS 16.0 |
+| i短剧 | 免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 | `1.0.0-release` | iOS 16.0 |
 | Kazumi | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 Flutter 实现。 | `2.4.7` | iOS 13.0 |
 | Kazumi-Swift | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。 | `3.1.3` | iOS 26.0 |
 | KMusic | 基于 SwiftUI 的多源音乐聚合播放器 | `2.3.0` | iOS 14.0 |

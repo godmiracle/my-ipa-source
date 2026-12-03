@@ -58,58 +58,58 @@
     "raoxwup/haka_comic": {
       "releases": [
         {
-          "id": 370422899,
-          "tag_name": "1.2.7",
-          "published_at": "2026-08-14T07:45:22Z",
-          "created_at": "2026-08-14T07:25:22Z",
+          "id": 467160149,
+          "tag_name": "1.2.8",
+          "published_at": "2026-12-03T02:20:24Z",
+          "created_at": "2026-12-03T01:58:23Z",
           "prerelease": false,
           "draft": false,
-          "body": "- 修复 #169 \r\n- webdav密码支持显隐切换 by @AIsouler \r\n- 设置中新增可自定义下载路径",
+          "body": "- 阅读页下一章按钮可长按拖动到任意位置 #179\r\n- 新增深色模式调暗漫画亮度，默认开启，可在阅读设置中关闭 #172 \r\n- 优化 #183 \r\n- 升级flutter sdk版本",
           "assets": [
             {
-              "name": "app-arm64-v8a-release-v1.2.7.apk",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.7/app-arm64-v8a-release-v1.2.7.apk",
-              "size": 15130429
+              "name": "app-arm64-v8a-release-v1.2.8.apk",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/app-arm64-v8a-release-v1.2.8.apk",
+              "size": 14972691
             },
             {
-              "name": "app-armeabi-v7a-release-v1.2.7.apk",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.7/app-armeabi-v7a-release-v1.2.7.apk",
-              "size": 14774077
+              "name": "app-armeabi-v7a-release-v1.2.8.apk",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/app-armeabi-v7a-release-v1.2.8.apk",
+              "size": 14658595
             },
             {
-              "name": "app-universal-release-v1.2.7.apk",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.7/app-universal-release-v1.2.7.apk",
-              "size": 38393249
+              "name": "app-universal-release-v1.2.8.apk",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/app-universal-release-v1.2.8.apk",
+              "size": 39797559
             },
             {
-              "name": "app-x86_64-release-v1.2.7.apk",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.7/app-x86_64-release-v1.2.7.apk",
-              "size": 15509567
+              "name": "app-x86_64-release-v1.2.8.apk",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/app-x86_64-release-v1.2.8.apk",
+              "size": 15410975
             },
             {
-              "name": "haka-comic-v1.2.7-amd64.deb",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.7/haka-comic-v1.2.7-amd64.deb",
-              "size": 16625396
+              "name": "haka-comic-v1.2.8-amd64.deb",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/haka-comic-v1.2.8-amd64.deb",
+              "size": 16769944
             },
             {
-              "name": "haka-comic-v1.2.7-arm64.deb",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.7/haka-comic-v1.2.7-arm64.deb",
-              "size": 15660112
+              "name": "haka-comic-v1.2.8-arm64.deb",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/haka-comic-v1.2.8-arm64.deb",
+              "size": 15755968
             },
             {
-              "name": "HaKa.Comic-Setup-v1.2.7.exe",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.7/HaKa.Comic-Setup-v1.2.7.exe",
-              "size": 15088120
+              "name": "HaKa.Comic-Setup-v1.2.8.exe",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/HaKa.Comic-Setup-v1.2.8.exe",
+              "size": 15213800
             },
             {
-              "name": "HaKa.Comic-v1.2.7.dmg",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.7/HaKa.Comic-v1.2.7.dmg",
-              "size": 27690525
+              "name": "HaKa.Comic-v1.2.8.dmg",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/HaKa.Comic-v1.2.8.dmg",
+              "size": 28997635
             },
             {
-              "name": "no-codesign-ios-v1.2.7.ipa",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.7/no-codesign-ios-v1.2.7.ipa",
-              "size": 13182030
+              "name": "no-codesign-ios-v1.2.8.ipa",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.8/no-codesign-ios-v1.2.8.ipa",
+              "size": 12833850
             }
           ]
         }

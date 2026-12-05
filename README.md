@@ -38,7 +38,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | AniCh | 支持超分辨率的在线动漫弹幕播放器 | `1.5.29` | iOS 12.0 |
 | AnimeFlow | 跨平台动漫视频播放器，支持多数据源、实时 4K 超分辨率与弹幕 | `2.7.1` | iOS 15.0 |
 | Animeko | 一站式弹幕追番平台 | `6.4.1` | iOS 14.0 |
-| Apollo for Reddit - GLASS | Apollo-Reborn build with Liquid Glass patch | `4.1.0` | iOS 未声明 |
+| Apollo for Reddit - GLASS | Apollo-Reborn build with Liquid Glass patch | `4.2.0` | iOS 未声明 |
 | Applesauce | A playful emulator for iOS | `0.4.2` | iOS 15.0 |
 | ARMSX2 | PlayStation 2 emulator for ARM64 | `2.6.1-nightly.20261202.0547` | iOS 17.0 |
 | Asspp | The ultimate multi-region App Store manager | `4.2.0` | iOS 17.0 |
@@ -89,7 +89,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | LightNovelShelf | 轻书架官方 Flutter 客户端 | `1.13.3` | iOS 15.0 |
 | LiLite | 轻盈顺滑的第三方哔哩哔哩客户端 | `1.0.61` | iOS 17.0 |
 | LinuxRunner | Run ARM64 Linux apps and desktops on iOS | `1.0.1` | iOS 15.0 |
-| LiveContainer+SideStore | Run iOS apps without actually installing them! | `3.8.14` | iOS 15.0 |
+| LiveContainer+SideStore | Run iOS apps without actually installing them! | `3.8.15` | iOS 15.0 |
 | LSX4 | Open-source PS4/PS5 emulator | `128.9954` | iOS 26.0 |
 | Madeira | Windows PC games on your iPhone | `0.2.0` | iOS 17.0 |
 | ManicEMU | All-in-one retro game emulator for iOS | `2.0.2` | iOS 15.0 |
@@ -97,7 +97,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Melee-PC | Native port of Super Smash Bros. Melee | `0.4.2` | iOS 14.0 |
 | MeloX | 使用 SwiftUI 开发的网易云音乐第三方客户端 | `1.5.0` | iOS 26.0 |
 | MiniWatts | Battery, charging and thermal instrument | `1.7.0` | iOS 17.0 |
-| Mori | Client-side media downloader for 16 platforms | `4.7.0` | iOS 14.0 |
+| Mori | Client-side media downloader for 16 platforms | `4.8.0` | iOS 14.0 |
 | Mornye | Hi-res music player with downloads | `5.5.0` | iOS 16.0 |
 | MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.1.0` | iOS 17.0 |
 | MoviePilotLite | MoviePilot 移动端，基于 Flutter 实现 | `1.3.3` | iOS 15.0 |

@@ -79,11 +79,11 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | GestaltX | MobileGestalt editor for iOS 27 with region-code tweaks and presets | `1.1.1` | iOS 26.0 |
 | Ghost Remote | Open terminals on your other iGhostVT devices | `1.7.3` | iOS 15.0 |
 | GlobalRefresh | 基于 iOS 画中画的悬浮窗高刷辅助工具 | `1.1.2` | iOS 15.0 |
-| GuoDuo | 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad | `1.3.0` | iOS 18.4 |
+| GuoDuo | 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad | `1.3.1` | iOS 18.4 |
 | HermesEnabler | Enable Hermès Watch Faces on any Apple Watch | `1.0` | iOS 17.0 |
 | HGhubX | 按需接入第三方插件与站点订阅的纯壳视频客户端 | `3.8.2` | iOS 15.0 |
 | Husk | Android app launcher for iOS | `3.4` | iOS 16.4 |
-| iBuilder | Switch games, built on your iPhone | `0.2.4` | iOS 26.0 |
+| iBuilder | Switch games, built on your iPhone | `0.2.5` | iOS 26.0 |
 | iDeck | Steam Big Picture on iPhone and iPad | `0.1.3` | iOS 26.0 |
 | iPadn | 下载 App Store 的历史版本与已下架应用 | `2.3.5` | iOS 17.0 |
 | iRAM+ | Enable Increased Memory Limit for sideloaded apps on device | `1.3.2` | iOS 16.0 |
@@ -111,7 +111,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | MiniWatts | Battery, charging and thermal instrument | `1.7.1` | iOS 17.0 |
 | Mori | Client-side media downloader for 16 platforms | `4.9.0` | iOS 14.0 |
 | Mornye | Hi-res music player with downloads | `5.5.1` | iOS 16.0 |
-| MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.1.3` | iOS 17.0 |
+| MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.1.4` | iOS 17.0 |
 | MoviePilotLite | MoviePilot 移动端，基于 Flutter 实现 | `1.3.3` | iOS 15.0 |
 | Musly | Free Navidrome client & Subsonic music player | `2.1.0` | iOS 15.0 |
 | NeoFreeBird | Modified Twitter with classic branding and QoL tweaks | `12.51` | iOS 15.0 |
@@ -152,10 +152,10 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | TwinDesk | Use your iPhone and your computers as one desk | `3.3.5` | iOS 16.0 |
 | Unbound | A client modification for Discord on mobile. | `355.0_1.13.2` | iOS 16.0 |
 | UTM | Virtual machines for iOS | `5.0.9-2` | iOS 14.0 |
-| VeneraNext | 跨平台漫画阅读器 | `1.20.0` | iOS 14.0 |
+| VeneraNext | 跨平台漫画阅读器 | `1.20.1` | iOS 14.0 |
 | VRCM | Bring your VRChat social life to your phone | `1.1.6` | iOS 15.3 |
 | WCLab | 在 iPhone 上开关微信灰度实验 | `2.0.5` | iOS 16.0 |
-| WQ Files | File manager for iOS 26 and 27 (worse_query) | `0.9.73` | iOS 26.0 |
+| WQ Files | File manager for iOS 26 and 27 (worse_query) | `0.9.74` | iOS 26.0 |
 | WQGuard | iOS 沙盒越权检测与侧载 IPA 审查工具 | `1.3.7` | iOS 16.0 |
 | WQManager | 无需越狱的 App 数据备份与缓存清理工具 | `0.7.1` | iOS 26.0 |
 | WQToolkit | File browser and maintenance panel for your own app containers | `1.0` | iOS 27.0 |

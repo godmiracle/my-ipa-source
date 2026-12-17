@@ -26,7 +26,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 已配置的 GitHub Releases 仓库同步而变化。
 
 <!-- BEGIN GENERATED APP LIST -->
-当前源收录 **136** 个应用；版本信息来自 AltGallery 与已配置的 GitHub Releases 仓库。
+当前源收录 **140** 个应用；版本信息来自 AltGallery 与已配置的 GitHub Releases 仓库。
 
 | 应用 | 简介 | 当前版本 | 最低系统 |
 | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | AnimeFlow | 跨平台动漫视频播放器，支持多数据源、实时 4K 超分辨率与弹幕 | `2.8.0` | iOS 15.0 |
 | Animeko | 一站式弹幕追番平台 | `6.4.1` | iOS 14.0 |
 | Apollo for Reddit | Apollo-Reborn build with Liquid Glass patch | `4.2.1` | iOS 15.0 |
-| APP | iOS 应用下载与签名工具 | `3.2.0` | iOS 16.4 |
+| APP | iOS 应用下载与签名工具 | `3.2.1` | iOS 16.4 |
 | Applesauce | A playful emulator for iOS | `0.4.2` | iOS 15.0 |
 | ARMSX2 | PlayStation 2 emulator for ARM64 | `2.6.1-nightly.20261214.0451` | iOS 17.0 |
 | Asspp | The ultimate multi-region App Store manager | `4.2.0` | iOS 17.0 |
@@ -77,9 +77,11 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Feather | On-device signing application | `2.10.1` | iOS 16.0 |
 | Fladder | A cross-platform Jellyfin frontend built on Flutter | `0.12.1` | iOS 15.0 |
 | GestaltX | MobileGestalt editor for iOS 27 with region-code tweaks and presets | `1.1.1` | iOS 26.0 |
+| Getipa | 轻量版 iOS IPA 商店客户端 | `1.3.1` | iOS 16.0 |
 | Ghost Remote | Open terminals on your other iGhostVT devices | `1.7.3` | iOS 15.0 |
 | GlobalRefresh | 基于 iOS 画中画的悬浮窗高刷辅助工具 | `1.1.2` | iOS 15.0 |
 | GuoDuo | 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad | `1.3.1` | iOS 18.4 |
+| Hackers | A native Hacker News reader for iPhone and iPad | `5.6.4` | iOS 26.0 |
 | HermesEnabler | Enable Hermès Watch Faces on any Apple Watch | `1.0` | iOS 17.0 |
 | HGhubX | 按需接入第三方插件与站点订阅的纯壳视频客户端 | `3.8.2` | iOS 15.0 |
 | Husk | Android app launcher for iOS | `3.4` | iOS 16.4 |
@@ -91,7 +93,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Iridium | Experimental Windows-game runtime for iPhone and iPad | `0.2.0` | iOS 18.0 |
 | iTorrent | Torrent client for iOS | `2.3.0-1` | iOS 16.0 |
 | i短剧 | 免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 | `1.0.36` | iOS 16.0 |
-| Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.23.0` | iOS 15.0 |
+| Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.25.2` | iOS 15.0 |
 | Kazumi | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 Flutter 实现。 | `2.5.0` | iOS 13.0 |
 | Kazumi-Swift | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。 | `3.2.0` | iOS 26.0 |
 | KMusic | 基于 SwiftUI 的多源音乐聚合播放器 | `2.3.0` | iOS 14.0 |
@@ -123,6 +125,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Orca | iPhone client for Orca, the agent development environment | `0.1.10` | iOS 26.0 |
 | Orchard | Apple Silicon macOS Ventura running inside an iPhone app | `0.2` | iOS 16.0 |
 | Photos Backup | On-device Google Photos backup | `0.4.1` | iOS 15.0 |
+| Pikapika | 跨平台漫画浏览器，支持 iOS、Android、macOS、Windows 和 Linux | `1.8.31` | iOS 12.0 |
 | PiliPlus | 使用Flutter开发的BiliBili第三方客户端 | `2.2.1` | iOS 14.0 |
 | PixAP | 专为 iPhone 和 iPad 打造的原生 Pixiv 客户端 | `2.4.1` | iOS 26.0 |
 | Pixiv-SwiftUI | 基于 SwiftUI 的 Pixiv 第三方客户端 | `0.16.3` | iOS 17.0 |
@@ -137,6 +140,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Rush Hours | Slide the cars, free the red one. | `2.2.2` | iOS 16.4 |
 | RyukSign | On-device iOS app signer and installer | `4.5.0` | iOS 16.0 |
 | SceneBox | Torrent streaming client | `1.0.4` | iOS 18.0 |
+| ServerBox | Monitor and manage Linux, Unix, and Windows servers | `1.0.2129` | iOS 15.0 |
 | Shirox | Personal anime and manga library manager for iOS | `1.0.6` | iOS 15.0 |
 | SideStore | Untethered alternative app store for iOS | `0.7.0-20261027.1507+cd260851` | iOS 15.0 |
 | Silverphase | 面向 iPhone 与 iPad 的原生胶片与印相模拟器 | `1.1.1` | iOS 18.0 |
@@ -163,8 +167,8 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | YouProEXTRA | YouTube mod with customizable tweaks | `21.50.4` | iOS 16.0 |
 | ZFeed | 轻量、纯净的多源 RSS 阅读器 | `0.0.5` | iOS 16.4 |
 | ZhihuMinusMinus | 轻量、纯净的第三方知乎客户端 | `0.10.3` | iOS 15.1 |
+| 小浣熊阅读 | 搜书快一点，读书舒服一点 | `0.1.25` | iOS 15.0 |
 | 红果独立版 | 在 iPhone 上发现好剧，随时接着看 | `0.2.2` | iOS 17.0 |
-| Pikapika | 跨平台漫画浏览器，支持 iOS、Android、macOS、Windows 和 Linux | `1.8.31` | iOS 12.0 |
 | HaKa Comic | 第三方哗咔漫画跨平台客户端 | `1.2.9` | iOS 13.0 |
 <!-- END GENERATED APP LIST -->
 

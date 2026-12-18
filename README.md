@@ -55,7 +55,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Camlo | 开幕 · 零门槛「滑动解锁变身 + 动态锁屏」壁纸工坊 | `1.3.5` | iOS 26.0 |
 | CarWithin | 在 iPhone 上运行并操作 CarPlay | `1.2.0` | iOS 16.0 |
 | Chance | Imageboard browser for iOS and Android | `1.2.9` | iOS 15.0 |
-| cilicili | 使用 SwiftUI 开发的BiliBili第三方客户端 | `2.2.2` | iOS 26.1 |
+| cilicili | 使用 SwiftUI 开发的BiliBili第三方客户端 | `2.2.3` | iOS 26.1 |
 | Cloudn | 网盘分享与短视频高速解析下载 | `1.4.2` | iOS 17.0 |
 | CoolapkDesktop | 非官方酷安第三方客户端 | `1.51.2` | iOS 14.0 |
 | D2R Mobile | Play Diablo II: Resurrected on iPhone and iPad | `1.0` | iOS 26.0 |
@@ -85,7 +85,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | HermesEnabler | Enable Hermès Watch Faces on any Apple Watch | `1.0` | iOS 17.0 |
 | HGhubX | 按需接入第三方插件与站点订阅的纯壳视频客户端 | `3.8.2` | iOS 15.0 |
 | Husk | Android app launcher for iOS | `3.4` | iOS 16.4 |
-| iBuilder | Switch games, built on your iPhone | `0.2.5` | iOS 26.0 |
+| iBuilder | Switch games, built on your iPhone | `0.2.6` | iOS 26.0 |
 | iDeck | Steam Big Picture on iPhone and iPad | `0.1.3` | iOS 26.0 |
 | iPadn | 下载 App Store 的历史版本与已下架应用 | `2.3.5` | iOS 17.0 |
 | iRAM+ | Enable Increased Memory Limit for sideloaded apps on device | `1.3.2` | iOS 16.0 |
@@ -93,7 +93,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Iridium | Experimental Windows-game runtime for iPhone and iPad | `0.2.0` | iOS 18.0 |
 | iTorrent | Torrent client for iOS | `2.3.0-1` | iOS 16.0 |
 | i短剧 | 免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 | `1.0.36` | iOS 16.0 |
-| Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.26.4` | iOS 15.0 |
+| Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.27.2` | iOS 15.0 |
 | Kazumi | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 Flutter 实现。 | `2.5.0` | iOS 13.0 |
 | Kazumi-Swift | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。 | `3.2.0` | iOS 26.0 |
 | KMusic | 基于 SwiftUI 的多源音乐聚合播放器 | `2.3.0` | iOS 14.0 |

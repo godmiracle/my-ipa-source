@@ -253,6 +253,31 @@
       ]
     },
     {
+      "name": "Antunes",
+      "bundleIdentifier": "com.antunes.app",
+      "developerName": "Anyu1014",
+      "subtitle": "聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端",
+      "localizedDescription": "Antunes 将网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐聚合到同一个客户端，并以统一界面支持 iOS 和 Android。它提供跨平台搜索、收藏与歌单、离线播放、歌词和自定义音源等功能。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/images/explore.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/images/radio.webp"
+      ],
+      "tintColor": "#222222",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "4.3",
+          "date": "2026-12-18T08:12:56Z",
+          "localizedDescription": "Antunes 4.3 双端同步更新。这一版让曲库真正跟着你走：断网也能查看已登录账号的资料、喜欢与歌单，打开已缓存的歌单，已下载的歌曲可以直接离线播放，恢复联网后自动刷新。点歌也更快：热搜里能匹配到同名歌曲的关键词可以直接播放，横屏每日推荐可选 Cover Flow 封面流；iOS 新增可展开、收起的竖式底栏，长按即可切换账号，Apple Music 风格播放页支持播放时自动收起操控栏。同时优化了高档音源下载、离线播放状态与歌单内搜索，修复滚动歌名点击热区和存储统计等问题。\n\n## 一、新增功能\n\n1. **离线曲库（iOS / Android）**：断网也能查看已登录账号的资料、喜欢和创建或收藏的歌单，并打开已缓存的歌单；已下载的歌曲可在离线歌单中直接查看和播放，恢复联网后自动刷新。\n2. **竖式底栏（iOS）**：在「底栏风格」中选择竖式底栏。轻点右下角圆钮可展开或收起竖排板块，长按圆钮可快速切换账号；板块较多时可滚动查看。\n3. **热搜榜单直接点歌（iOS / Android）**：能匹配到同名歌曲的热搜关键词会显示播放按钮，点一下即可播放；歌手、话题类热搜仍进入搜索，也可长按或通过菜单选择「搜索关键词」。\n4. **每日推荐横屏封面流（iOS / Android）**：封面样式选择 Cover Flow 后，横屏查看每日推荐会显示可滑动的封面流，支持点封面播放、随机播放和刷新。\n5. **Apple Music 风格播放页支持自动收起操控栏（iOS）**：开启「播放时收起操控栏」后，播放中会自动隐藏操控栏；轻点原操控区域即可唤回，不会误触歌词。\n\n## 二、优化与修复\n\n6. **离线播放更可靠**：断网时可自动使用已下载或已缓存版本，并按实际音质显示；修复 Android 离线播放已下载歌曲时状态识别异常，以及切换音质时显示短暂丢失的问题。\n7. **高档音源下载更稳定**：优化网易云超清母带、沉浸声等音源的下载与回退；QQ 音乐 Hi-Res、臻品母带等无损以上音源遇到失效地址会自动刷新，下载列表如实显示实际档位。\n8. **iOS 26 过渡更顺滑**：自定义底栏下打开或收起正在播放页时也使用原生封面缩放转场；优化 Safari 底栏迷你播放条在展开、折叠时的布局稳定性。\n9. **Safari 底栏跟随板块排序**：播放键右侧的独立圆形入口会显示最右侧板块，调整板块顺序后同步生效。\n10. **iOS 歌单内查找更方便**：渐变或封面流样式下也能直接搜索歌单；本地聚合歌单支持按专辑名筛选。\n11. **修复播放页滚动文字点击不准**：长歌名、歌手信息滚动时，点击歌手或专辑仍能准确跳转。\n12. **修复存储占用重复计算**：已下载歌曲与离线镜像共用同一文件时，不再重复计入占用空间。\n13. **底栏设置更简洁**：将相关底栏选项整合为「底栏风格」选择；板块管理中锁定「我的」不可关闭时，仍可自由调整排序。\n14. **账号与热搜体验优化**：账号较多时，快速切换账号的列表可滚动查看；连续点击热搜或切换平台、账号时，不会出现结果错乱或显示上一个账号的数据。\n\n## 下载\n\n| 平台 | 文件 | 版本 | 系统要求 |\n| --- | --- | --- | --- |\n| iOS | `Antunes-4.3.ipa` | 4.3（构建号 60） | iOS 17 及以上 |\n| Android | `Antunes-4.3.apk` | 4.3（versionCode 43） | Android 10（API 29）及以上 |\n\n源码与安装包同在本仓库的 `4.3` 分支：`Sources/`、`android/`、`ios/`、`Scripts/package.sh`，`dist/` 里是上面两个包。上一个发布分支是 `4.2`。",
+          "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/4.3/Antunes-4.3.ipa",
+          "size": 12277299,
+          "minOSVersion": "16.0"
+        }
+      ]
+    },
+    {
       "name": "Apollo for Reddit",
       "bundleIdentifier": "com.christianselig.Apollo",
       "developerName": "Christian Selig (& Apollo-Reborn contributors)",
@@ -971,20 +996,24 @@
       "localizedDescription": "EhPanda is an unofficial E-Hentai app for iOS & iPadOS built with SwiftUI & TCA. It supports almost all E-Hentai gallery categories, gallery browsing with filters, gallery details with tags & related galleries, posting / editing / replying to comments, H@H archiving, torrent listing, E-Hentai settings, and SNI-bypass (domain fronting) for restricted networks. Localization is built in and the app icon and accent color are customizable.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/icon.webp",
       "screenshots": [
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/home.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/detail.webp",
-        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/comment.webp"
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/01-home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/02-detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/03-reading.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/04-comments.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/05-downloads.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/06-filters.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/07-more.webp"
       ],
       "tintColor": "#0f766e",
       "category": "entertainment",
       "versions": [
         {
-          "version": "2.8.1",
-          "date": "2026-07-20T12:12:04Z",
-          "localizedDescription": "1. feat: Adapt to the new Liquid Glass design.\r\n3. fix: Gesture issue in the reading page.\r\n4. fix: Crash issue in eh setting page.\r\n5. fix: A minor issue in search page.",
-          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/v2.8.1/EhPanda.ipa",
-          "size": 7352364,
-          "minOSVersion": "26.0"
+          "version": "3.1.0",
+          "date": "2026-11-30T09:08:57Z",
+          "localizedDescription": "EhPanda 3.1.0 includes the following improvements.\n\n- Tags you keep in My Tags are marked in every list and on gallery pages. Add or remove a tag from its menu, and manage your tag sets in Settings.\n- Webtoons can always be read vertically. Turn it on in Reading settings, and EhPanda switches when a gallery's pages are tall.\n- Waiting downloads are listed in the order they will run, and each gallery's menu can download it now, next or at another place in the queue.\n- The Read button shows the page you will resume at and how far you've read. Lists mark the galleries you've favorited and strike through the date of an expunged gallery. Each E-Hentai setting saves on its own, the Sort Order menu in Favorites shows the order in use, and editing a comment keeps its formatting.\n- Save a search keyword as a saved search, and get tag suggestions in the saved search editor. Crash reports are sent, with personal details removed, so crashes can be fixed. Plus pointer hover effects on iPad and many fixes.\n\n<details>\n<summary>Deutsch</summary>\n\nEhPanda 3.1.0 bringt folgende Verbesserungen:\n\n- Tags, die du bei E-Hentai in „Meine Tags“ gespeichert hast, sind jetzt in allen Galerielisten und auf den Galerieseiten markiert. Über das Menü eines Tags fügst du ihn zu „Meine Tags“ hinzu oder entfernst ihn daraus. Deine Tag-Sets verwaltest du auf der neuen Seite „Meine Tags“ in den Einstellungen.\n- Neu in den Einstellungen unter „Lesen“ ist die Option „Webtoons immer vertikal lesen“. Ist sie eingeschaltet, wechselt EhPanda bei Galerien mit besonders hohen Seiten automatisch zum vertikalen Lesen.\n- Downloads in der Warteschlange stehen jetzt in der Reihenfolge, in der sie starten. Im Menü einer Galerie kannst du sie sofort oder als Nächstes laden und in der Warteschlange nach oben oder unten verschieben.\n- Der Button „Lesen“ zeigt jetzt, auf welcher Seite du weiterliest und wie viel du schon gelesen hast. In Listen sind Galerien aus deinen Favoriten markiert. Bei Galerien, die E-Hentai entfernt hat, ist das Datum durchgestrichen. In den „E-Hentai-Einstellungen“ wird jetzt jede Option einzeln gespeichert. Das Menü „Sortierung“ in den Favoriten zeigt die gerade gewählte Reihenfolge an. Beim Bearbeiten eines Kommentars bleibt die Formatierung erhalten.\n- Mit „Suche speichern“ machst du jetzt aus einem Suchbegriff eine gespeicherte Suche, und beim Bearbeiten einer gespeicherten Suche werden dir passende Tags vorgeschlagen. EhPanda sendet jetzt Absturzberichte ohne persönliche Daten, damit Abstürze behoben werden können. Neu auf dem iPad sind Hover-Effekte für den Zeiger. Außerdem wurden viele Fehler behoben.\n\n</details>\n\n<details>\n<summary>日本語</summary>\n\nEhPanda 3.1.0 では、次の点を改善しました。\n\n- E-Hentai アカウントのマイタグに登録しているタグに、どのギャラリー一覧でもギャラリーの詳細画面でも目印が付くようになりました。タグのメニューから、そのタグをマイタグに追加したり外したりできるようになりました。タグセットは「設定」に新しく加わった「マイタグ」で管理できます。\n- 「設定」の「閲覧」に「Webtoonは常に縦読みで表示」を追加しました。オンにすると、ページが縦に長いギャラリーでは自動で縦読みに切り替わります。\n- 待機中のダウンロードが、始まる順に並ぶようになりました。ギャラリーごとのメニューから「今すぐダウンロード」や「次にダウンロード」を選べるようになり、「上へ移動」と「下へ移動」で順番も変えられます。\n- 「読む」ボタンに、再開するページとどこまで読んだかが表示されるようになりました。ギャラリー一覧では、お気に入りに追加したギャラリーにマークが付き、削除済みのギャラリーは日付に取り消し線が引かれるようになりました。「E-Hentai 設定」は項目ごとに保存されるようになりました。「お気に入り」の「並び順」メニューで、選択中の並び順が分かるようになりました。コメントを編集しても書式が崩れなくなりました。\n- 検索キーワードを「検索を保存」から「保存した検索」に追加できるようになりました。「保存した検索」の編集画面では、タグの候補が表示されるようになりました。クラッシュの修正に役立てるため、個人情報を取り除いたクラッシュレポートを送信するようになりました。iPad ではポインタのホバー効果に対応しました。このほか、多くの不具合を修正しました。\n\n</details>\n\n<details>\n<summary>한국어</summary>\n\nEhPanda 3.1.0의 개선 사항은 다음과 같습니다.\n\n- E-Hentai 계정의 '내 태그'에 등록한 태그가 이제 모든 갤러리 목록과 갤러리 페이지에서 구분되어 표시됩니다. 태그 메뉴에서 해당 태그를 '내 태그'에 추가하거나 '내 태그'에서 제거할 수 있습니다. 태그 세트는 '설정'에 새로 추가된 '내 태그' 페이지에서 관리할 수 있습니다.\n- 이제 웹툰을 항상 세로로 읽을 수 있습니다. '설정'의 '읽기'에서 '웹툰은 항상 위에서 아래로 읽기'를 켜면, 페이지가 세로로 긴 갤러리는 자동으로 세로 읽기로 전환됩니다.\n- '다운로드'에서 대기 중인 갤러리가 이제 다운로드될 순서대로 표시됩니다. 각 갤러리 메뉴에서 '지금 다운로드'나 '다음에 다운로드'를 고르거나, '위로 이동'과 '아래로 이동'으로 대기열 순서를 바꿀 수 있습니다.\n- 이제 '읽기' 버튼에 이어서 읽을 페이지와 진행률이 표시됩니다. 목록에서 즐겨찾기한 갤러리를 바로 알 수 있고, 삭제된 갤러리는 날짜에 취소선이 그어집니다. 'E-Hentai 설정'은 이제 항목마다 따로 저장됩니다. '즐겨찾기'의 '정렬 순서' 메뉴에서 현재 적용된 순서를 확인할 수 있습니다. 댓글을 수정할 때 서식이 유지됩니다.\n- '검색 저장'으로 검색어를 '저장된 검색'에 추가하고, 저장된 검색을 편집할 때 태그를 추천받을 수 있습니다. 이제 앱이 비정상적으로 종료되면 문제 해결을 위해 개인 정보를 제외한 오류 보고서가 전송됩니다. iPad에서는 포인터 호버 효과를 지원합니다. 그 밖에도 여러 버그를 수정했습니다.\n\n</details>\n\n<details>\n<summary>简体中文</summary>\n\nEhPanda 3.1.0 带来以下改进。\n\n- 你在 E-Hentai 账号“我的标签”里的标签，现在会在所有画廊列表和画廊页面中标出来。在标签的菜单里，可以把它加入“我的标签”或从中移除。标签组可以在“设置”里新增的“我的标签”页面管理。\n- 条漫现在可以始终垂直阅读。在“阅读”设置中打开“条漫一律垂直阅读”后，只要画廊的页面是长图，EhPanda 就会自动切换为垂直阅读。\n- “下载”里排队等待的画廊，现在按将要下载的顺序排列。在每个画廊的菜单里，“立即下载”会马上开始下载，“接着下载”会把它排到下一位，“往前移”和“往后移”则可以调整它在队列中的位置。\n- “阅读”按钮现在会显示你将从第几页继续读，以及已读进度。列表会把你已收藏的画廊标出来，已下架画廊的日期会加上删除线。“E-Hentai 设置”中的每一项都会单独保存。“收藏”里的“排序方式”菜单会显示当前使用的排序。编辑评论时会保留原有格式。\n- 现在可以用“保存为快速搜索”把搜索关键词存起来，编辑快速搜索时还会给出标签建议。EhPanda 现在会先去除个人信息，再发送崩溃报告，以便修复崩溃。在 iPad 上新增了指针悬停效果。此外还修复了许多问题。\n\n</details>\n\n<details>\n<summary>繁體中文</summary>\n\nEhPanda 3.1.0 帶來以下改進。\n\n- 你 E-Hentai 帳號「我的標籤」裡的標籤，現在會在所有畫廊列表和畫廊頁面上標示出來。在標籤的選單裡，也可以直接把它加入或移出「我的標籤」。標籤組可以在「設定」裡新的「我的標籤」頁面管理。\n- 條漫現在可以一律垂直閱讀。在「設定」的「閱讀」裡打開「條漫一律垂直閱讀」後，只要畫廊的頁面是長圖，EhPanda 就會自動切換成垂直閱讀。\n- 「下載」裡等待中的畫廊，現在會依照輪到下載的順序排列。在每個畫廊的選單裡，「立即下載」會馬上開始下載，「接著下載」會把它排到下一個，「往前移」和「往後移」則可以調整它在佇列中的位置。\n- 「閱讀」按鈕現在會顯示接下來從第幾頁繼續讀，以及目前的閱讀進度。列表會標出你收藏的畫廊，已下架畫廊的日期也會加上刪除線。「E-Hentai 設定」的每個項目都會個別儲存。「收藏」的「排序方式」選單會標示目前使用的排序。編輯留言時會保留原本的格式。\n- 你可以用「儲存為快速搜尋」把搜尋關鍵字存起來，編輯快速搜尋時也會提供標籤建議。EhPanda 現在會先移除個人資料，再傳送閃退報告，以便修正閃退問題。iPad 版加入了游標懸停效果。另外也修正了許多錯誤。\n\n</details>",
+          "downloadURL": "https://github.com/EhPanda-Team/EhPanda/releases/download/3.1.0/EhPanda-AltStore.ipa",
+          "size": 21045449,
+          "minOSVersion": "27.0"
         }
       ]
     },
@@ -1195,11 +1224,11 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.4.4",
-          "date": "2026-12-19T04:22:26Z",
-          "localizedDescription": "Getipa v1.4.4 未签名 IPA。\n\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\n\n开发者：公众号少年歌行pro",
-          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.4.4/Getipa-unsigned.ipa",
-          "size": 2478727,
+          "version": "1.5.1",
+          "date": "2026-12-19T08:06:02Z",
+          "localizedDescription": "桌宠商店直连上游扩池186只（动漫/游戏全纳入，含蕾姆/阿尼亚/哆啦A梦），远程清单共219只；直连形象经镜像拉取图集本地组装；原33只自有包不变。\r\n\r\nGetipa v1.5.1 未签名 IPA。\r\n\r\n本 .ipa 为未签名包：请在 iPhone 上用 LCSign 以你自己的开发者证书（.p12 + .mobileprovision）签名后安装，并在「设置 > 通用 > VPN 与设备管理」中信任开发者 App。\r\n\r\n开发者：公众号少年歌行pro",
+          "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.5.1/Getipa-unsigned.ipa",
+          "size": 2560947,
           "minOSVersion": "16.0"
         }
       ]
@@ -1593,11 +1622,11 @@
       "category": "entertainment",
       "versions": [
         {
-          "version": "1.29.0",
-          "date": "2026-12-18T16:55:44Z",
-          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.29.0+151-g214e5e9854d6",
-          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.0%2B151-g214e5e9854d6/Jellume-1.29.0-ios-unsigned.ipa",
-          "size": 23230950,
+          "version": "1.29.3",
+          "date": "2026-12-19T07:37:05Z",
+          "localizedDescription": "## What's Changed\n* 修复本地播放中转不跟随 302 重定向导致无法播放的问题 by @EkkoG in https://github.com/eater-altria/Jellume/pull/4\n* 统一手机和电视播放器的选集体验，修复毛玻璃显示和遥控器焦点恢复问题 by @eater-altria in https://github.com/eater-altria/Jellume/pull/5\n* 默认关闭自定义弹幕 API 的 HTTP 弹窗提醒，新增编译开关 DANMAKU_HTTP_WARNING by @GQingL in https://github.com/eater-altria/Jellume/pull/6\n* 新增网络开关 by @GQingL in https://github.com/eater-altria/Jellume/pull/7\n* Android TV 使用 libdovi 在本地将杜比视界 Profile 7 转为 8.1 by @eater-altria in https://github.com/eater-altria/Jellume/pull/8\n* 统一各端网络设置入口，将 HTTP 连接提醒与电视代理放在同一页 by @eater-altria in https://github.com/eater-altria/Jellume/pull/9\n\n## New Contributors\n* @EkkoG made their first contribution in https://github.com/eater-altria/Jellume/pull/4\n* @eater-altria made their first contribution in https://github.com/eater-altria/Jellume/pull/5\n* @GQingL made their first contribution in https://github.com/eater-altria/Jellume/pull/6\n\n**Full Changelog**: https://github.com/eater-altria/Jellume/commits/direct-v1.29.3+154-g0fae4536f1af",
+          "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.29.3%2B154-g0fae4536f1af/Jellume-1.29.3-ios-unsigned.ipa",
+          "size": 23249271,
           "minOSVersion": "15.0"
         }
       ]
@@ -2166,6 +2195,31 @@
       ]
     },
     {
+      "name": "MyDouyin",
+      "bundleIdentifier": "dev.margbug.mydouyin.ios",
+      "developerName": "margbug01",
+      "subtitle": "开源原生十合一视频、直播、小说与有声书客户端",
+      "localizedDescription": "MyDouyin 是开源原生十合一视频、直播、小说与有声书客户端。iOS 版使用 UIKit 与 AVFoundation 硬件解码，并共享 Go 内核。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/2.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/3.webp"
+      ],
+      "tintColor": "#25F4EE",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "0.4.5",
+          "date": "2026-12-19T08:40:20Z",
+          "localizedDescription": "> [!TIP]\n> **选包速查**：Android 手机 / 平板 / TV 不确定位数请直接下载 `mydouyin-tv-0.4.5-universal.apk`（Android 6.0+）；确认架构可选更小的 `arm64-v8a`（64 位）或 `armeabi-v7a`（32 位）；Android 5.1 老电视选 `api22`；iOS 侧载选 `mydouyin-ios-0.4.5-unsigned.ipa`。\n> 找 **macOS / Windows / Linux 桌面端**？**[点此前往桌面端最新版](https://github.com/margbug01/MyDouyin/releases/latest)** · [官网全平台加速下载](https://mydouyin.pages.dev/#install)\n\n- **Android 手机防烧屏外观、四象限手势与抖音/红果交互全面升级** 设置新增 **「界面显隐与防烧屏」**（顶部导航栏支持显示 / 仅保留搜索 / 全部隐藏、右侧操作栏与简介均可单独隐藏并支持 10%–100% 透明度调节，含返回键安全兜底）与 **「四象限自定义手势」**（左上/右上/左下/右下 4 象限 × 双击/长按共 8 槽自由绑定点赞、评论、收藏、分享、作者主页、2×倍速、清屏等，#1032）。修复手机刷抖音与红果时右侧操作栏吞掉长按无法 2× 倍速的问题，并为嵌入式推荐/刷剧页补齐「▶▶ 2× 倍速中」浮层（#1070）。手机端 **红果短剧** 切集接入 `ShortSlide` 1:1 跟手整页过渡动画、落定淡入「第 N 集」提示与可关闭的切集触感开关（#1069）；选集面板新增「多选」批量下载（长按直入、全选/反选/区间选、防重复）与离线下载页按剧归组本地连播（#1068）；非低内存手机切后台静音暂停保活 90 秒，回前台秒续播不再黑屏重载（#1067）；恢复红果/抖音横屏全屏左 40% 调亮度、右 40% 调音量滑动手势（#1081）。手机 **抖音** 横屏播放默认隐藏作者与覆盖层（保留左下角「竖屏/锁定横屏」与进度条），单击显隐并显示明显暂停/播放键（#1080）。\n- **Android TV 多账号切换、默认清晰度、老电视/索尼 MTK 专项修复与 iPad 侧边栏** 共享内核补齐 **B 站多账号**（老单账号无缝迁移），**Android TV**「设置 → 平台与账号」正式上线遥控器友好的 **多账号切换面板**（支持抖音 / B 站 / YouTube 一键切换、扫码新增与两步确认防误删，#1074）。Android TV 与手机同步补齐抖音视频（「智能 / 最高画质」）与新增 **抖音直播清晰度**（`douyinLiveQuality`）默认档位设置并跨平台持久化（#835）。针对索尼旧款 MTK 电视 4K 正常、仅 1080P 竖屏分裂问题，精准收窄至 `OMX.MTK.VIDEO.DECODER.AVC` 优先在 1080P 原画质切软件解码器播放、仅软解不可播时再安全降 720P（不误伤 4K HEVC，#1030）。修复 Android 5.1（API 22）海思电视 `release` 默认 500ms 超时卡死下个视频的问题（低版本/低内存全应用放宽至 4s、先摘监听清 Surface 并支持 `ERROR_CODE_TIMEOUT` 自动重建，#1054）。修复 OkHttp 环回默认并发上限 5 被慢封面占满导致「内核桥接状态 / 检查更新」卡死在「检测中…」（API 提至 64、封面独立隔离、健康检查绕过队列，#1062）。修复 Android 10–14 应用内更新在后台被静默吞掉安装确认页与 Android 8 以前漏检全局「未知来源」开关（#1065）。**iOS / iPad** 宽屏左侧边栏新增一键收起与顶栏/左边缘滑动/键盘 `⌘\\` 唤回（记住折叠状态，#1073）。\n- **共享内核全端修复（Android / iOS / Web）** 修复 YouTube 点播 `/player` 风控无 `WebCookies` 时不回退匿名 `/watch` 导致 TV 误报「要求验证当前网络」（#1071）；人人视频不可播画质自动标注 `· 登录 / · VIP` 并拦截提示不再静默降标清（#1089）；红果多季追剧按季独立不再吞季（#1078）；伴侣 JVM 引擎遇到 `DexClassLoader` 带壳 T3 源明确说明原因，并自动回退电视本机 ART 解析或提供错误页一键开启入口（#1058）。\n\n---\niOS 未签名 `.ipa` 适用于 TrollStore / SideStore / AltStore / Sideloadly 侧载安装。\nCloudflare R2 加速源：`https://dl.imclawd.tech/mydouyin/mobile-latest.json`",
+          "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.5/mydouyin-ios-0.4.5-unsigned.ipa",
+          "size": 19432956,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "NeoFreeBird",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "NeoFreeBird",
@@ -2402,6 +2456,35 @@
           "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车\r\n\r\n更新内容: 图片超分, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n点击版本号7次注册\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が発生する場合があります。発電していないと表示される場合は、しばらくしてから更新してください。その後は自動更新になります。）自動的にアプリを開けない場合は、アプリ内の稲妻アイコンの一番下にある入口をご確認ください。問題があれば、早めに Issue を作成してください。 / (최대 1시간 정도 지연될 수 있습니다. 발전한 적이 없다고 표시되면 잠시 후 새로고침해 보세요. 이후에는 자동 갱신됩니다.) 앱이 자동으로 열리지 않으면, 앱 내 번개 아이콘 섹션의 맨 아래에서 입구를 찾아주세요. 문제가 있으면 즉시 이슈를 등록해 주세요. / (Puede haber un retraso de hasta 1 hora. Si aparece que no has contribuido, actualiza después de un rato. Después, se renovará automáticamente.) Si la app no se abre automáticamente, busca la entrada al final de la sección del icono de rayo dentro de la app. Si tienes algún problema, abre un issue a tiempo. / (Il peut y avoir jusqu’à 1 heure de délai. Si l’application indique que vous n’avez pas contribué, actualisez après un moment. Ensuite, le renouvellement sera automatique.) Si l’application ne peut pas s’ouvrir automatiquement, veuillez chercher l’entrée tout en bas de la section de l’icône éclair dans l’application. En cas de problème, veuillez ouvrir une issue rapidement.\r\n- METHOD 3：[Play chat games / 通过聊天游戏 / チャットゲームで遊ぶ / 채팅 게임으로 즐기기 / Jugar a juegos de chat / Jouer à des jeux de chat](https://t.me/+7EyAiARvtENkMTU1)\r\n\r\n\r\n\r\n",
           "size": 22234580,
           "minOSVersion": "12.0"
+        }
+      ]
+    },
+    {
+      "name": "PiliNara",
+      "bundleIdentifier": "com.example.pilinara",
+      "developerName": "Starfallan",
+      "subtitle": "基于 PiliPlus 的第三方 Fork，加入个人定制改动",
+      "localizedDescription": "基于 PiliPlus 的第三方 Fork，保留上游功能并加入个人定制改动。支持导入和导出 PiliPlus 的设置与数据。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/icon.webp",
+      "screenshots": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/bangumi_detail.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/dynamic.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/member.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/search.webp"
+      ],
+      "tintColor": "#50B070",
+      "category": "entertainment",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "buildVersion": "6286",
+          "date": "2026-12-09T05:20:14Z",
+          "localizedDescription": "## 2.2.1 -[Tsaritsa] - 2026-12-09\n\n本版新增支持对评论区用户名使用关键词和正则进行屏蔽，方便过滤刷屏与广告账号。其余 fork 重点改动集中在播放与可控性：全屏播放器支持自定义布局编辑，宽屏播放页可以拖调双栏比例；弹幕个人屏蔽新增总开关且改动后即时生效，缓存视频也补上了弹幕密度进度条；推荐流支持设置单次加载上限，并新增 Linux arm64 构建。上游这轮合入了 2.2.1，带来粉丝勋章管理、直播在线心跳和离线视频音量均衡。修的问题里比较要紧的是实时音量增强与音量模式隔离、多账号续播与加载期间手动跳转被覆盖、听视频返回详情页进度不同步，以及桌面端全屏/最大化窗口配置污染与 Linux 状态栏遮挡。\n\n### Added\n\n- **全屏播放器布局编辑**：视频全屏状态下，播放器三点菜单新增「编辑布局」入口，可在预览界面拖拽调整顶部栏、操作栏（点赞/投币/收藏/缓存/分享）、底部控制栏与左右侧栏（锁定/截图，支持左右互换）的控件顺序，或点击切换各控件与时间、电量、观看人数、弹幕数的显隐，并支持恢复默认布局。首次使用自动迁移原有相关开关设置，启用自定义布局后播放设置中的对应条目仅作用于直播及小窗。\n- **播放页双栏比例调节**：平板与桌面端横屏双栏布局下，播放器三点菜单新增「页面比例」入口，可拖拽分隔线调整左右两栏宽度比例并持久化保存，支持恢复默认比例。\n- **弹幕个人屏蔽规则总开关与即时生效**：弹幕设置面板与「屏蔽规则管理」页新增「个人屏蔽规则」总开关，可一键暂停/恢复全部个人屏蔽规则；规则与云屏蔽等级改为显示前过滤，开关、增删规则或调整等级后当前画面已加载弹幕即时隐去或恢复，并在规则同步失败时保护本地规则数据。（#441）\n- **缓存视频弹幕密度进度条**：离线缓存视频播放时支持读取本地缓存弹幕生成高能（弹幕密度）进度条；高能进度条设置同步说明各来源选项在本地视频下的行为（「优先官方 / 弹幕密度」均使用本地缓存弹幕，「仅官方」在本地视频不显示）。（#453）\n- **推荐视频分批展示与单次加载上限**：推荐设置新增「单次加载视频上限」（默认不限制，可选 10/20/30 条或自定义正整数），将单次请求的推荐结果按上限分批展示，下滑到底部或刷新时优先从本地暂存批次取出。\n- **评论用户名称关键词过滤**：评论设置新增「评论用户名称关键词过滤」，按每行一条独立正则（忽略大小写）匹配评论作者的原始昵称（不匹配本地备注），受白名单及已开启的 UP 主相关保留设置豁免。\n- **简介缓存按钮显隐开关**：外观设置新增「显示缓存按钮」开关（默认开启），可控制 UGC 与番剧简介操作栏的缓存按钮显隐；同时移除「首页背景渐变」开关的重启生效提示。\n- **可关闭长按上滑锁定倍速**：倍速设置新增「长按上滑锁定倍速」开关（默认开启），关闭后仍可长按临时倍速播放，上滑不再锁定、松手即恢复原速。（#492）\n- **新增 Linux arm64 构建**：发布产物新增 Linux arm64 架构的 `.deb` 与 `.tar.gz` 安装包。（#499）\n- **（上游改动）粉丝勋章管理与自动佩戴**：个人主页菜单新增「粉丝勋章」入口，支持分页查看全部勋章、佩戴/取消佩戴、显示设置与跳转主播主页；播放设置新增「自动佩戴直播间粉丝牌」开关。\n- **（上游改动）离线缓存补全音量均衡与合集信息更新**：缓存视频时保存音量均衡数据，离线播放可正常应用音量均衡；下载管理页支持单条、分集及合集批量「更新音量均衡」（番剧与空降合并为「更新空降、音量均衡」）及「更新合集信息」。\n- **（上游改动）直播间在线心跳（Live Trace）**：接入直播间 trace 上报与签名机制，并统一直播间登录状态判定。（#2073）\n- **（上游改动）楼中楼评论树切换视图**：生成线程化评论树后可再次点击切换回普通列表；剩余未加载页数较少或已折叠时无需弹窗确认直接加载。（#3563）\n- **（上游改动）专栏文集支持倒序**：专栏文集右上角新增排序菜单，支持正序与倒序查看文章列表。（#3566）\n- **（上游改动）动态折叠全文跳转**：支持新版动态图文（Opus）的折叠跳转链接，点击直接进入专栏详情页查看全文。\n\n### Changed\n\n- **悬浮底栏样式与交互调整**：加宽选中指示器并对齐 Material 3 圆角形状与容器配色，增加底栏左右外边距，改善水波纹层叠顺序与不可点击状态表现，并补充 `tabBar` 语义无障碍支持。\n- **（上游改动）回退桌面端最小窗口尺寸计算改动**：恢复此前窗口尺寸与位置计算逻辑（回退 #3478）。\n- **（上游改动）优化 Linux MPRIS 与全局重建性能**：切换 `audio_service_mpris` 依赖分支以改进系统媒体控制（#3560）；优化各页面 `MediaQuery` 读取方式减少不必要重建，更新回复 gRPC proto（#3535）及 `image_cropper` 等依赖与 Flutter 补丁。\n\n### Fixed\n\n- 修复实时音量增强并恢复音量模式隔离：改用 `af add` / `af-command` 动态调节 `alimiter` 增益并在播放重载时自动恢复（不可用时回退原生音量），同时让视频、直播与听视频页的播放器音量调节统一走限幅增强，并在开启「应用内音量」时屏蔽播放器音量入口。（#440）\n- 修复多账号续播与加载期间手动跳转：改为并行拉取播放地址与账号历史进度并通过起播位置恢复，确认续播前暂停历史上报并保留加载期间最后一次手动跳转，同时区分 SponsorBlock 手动操作与自动跳过，避免覆盖用户进度。\n- 修复从「听视频」页面返回视频详情页后播放进度不同步：在听视频拖动进度或播完时同步回写，返回详情页复用播放器时自动跳转到最新进度。（#497）\n- 修复直播间启用「只听音频」时返回流仍带视频轨未禁用画面轨道的问题，以及从直播间切到点播视频时误继承「只听音频」及自动只听音频状态。（#442）\n- 修复 macOS 鼠标双击播放器切换全屏过早触发的问题：改为等双击确认且指针派发完成后再切全屏，避免原生全屏过渡丢失抬起事件（Windows 与 Linux 行为不变）。（#435）\n- 修复评论分享图片在大字体缩放下封面容器高度固定及日期信息行截断溢出。（#465）\n- 修复视频详情页相关推荐过早进入双栏及窄卡片下三点菜单遮挡标题、播放数与弹幕数信息的问题。\n- 修复离线缓存页（单视频/合集/分集卡片）右上角「更多」菜单位置偏移。（#485）\n- 修复关键词过滤列表为空时首次快捷屏蔽频道或标题失败（返回不可变空列表导致追加异常）。（#443）\n- 修复桌面端全屏或最大化时误覆盖保存的窗口尺寸与位置，以及 Linux（Wayland 等环境）近整屏窗口恢复后遮挡系统状态栏或面板的问题（改为最大化恢复并退出误存全屏态）。（#463）\n- **（上游改动）** 修复启用侧边栏时底部导航栏仍可能被启用显示的问题。（#3632）\n- **（上游改动）** 修复键盘/悬停触发进度条预览缩略图残留或与拖动冲突（#3522）、专栏 Opus 卡片类型为空时的空指针异常、下载分集合集索引错位、画质变更未刷新下载队列、匿名账号清除后获取 buvid3 失败，以及 DASH 视频流为空时的异常崩溃。",
+          "downloadURL": "https://github.com/Starfallan/PiliNara/releases/download/2.2.1/PiliNara_ios_2.2.1%2B6286.ipa",
+          "size": 26751816,
+          "minOSVersion": "15.0"
         }
       ]
     },
@@ -3552,15 +3635,37 @@
   ],
   "news": [
     {
+      "appID": "dev.margbug.mydouyin.ios",
+      "title": "MyDouyin 0.4.5 · 19 Dec 2026",
+      "identifier": "MyDouyin-release-mobile-v0.4.5",
+      "caption": "MyDouyin 0.4.5 is available.",
+      "date": "2026-12-19T08:40:20Z",
+      "tintColor": "#25F4EE",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/margbug01/MyDouyin/releases/tag/mobile-v0.4.5"
+    },
+    {
       "appID": "com.sngx.getipa",
-      "title": "Getipa 1.4.4 · 19 Dec 2026",
-      "identifier": "Getipa-release-v1.4.4",
-      "caption": "Getipa 1.4.4 is available.",
-      "date": "2026-12-19T04:22:26Z",
+      "title": "Getipa 1.5.1 · 19 Dec 2026",
+      "identifier": "Getipa-release-v1.5.1",
+      "caption": "Getipa 1.5.1 is available.",
+      "date": "2026-12-19T08:06:02Z",
       "tintColor": "#7030E0",
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/news.webp",
       "notify": true,
-      "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.4.4"
+      "url": "https://github.com/sngxpro3/Getipa/releases/tag/v1.5.1"
+    },
+    {
+      "appID": "app.altriayu.jellume",
+      "title": "Jellume 1.29.3 · 19 Dec 2026",
+      "identifier": "Jellume-release-direct-v1.29.3+154-g0fae4536f1af",
+      "caption": "Jellume 1.29.3 is available.",
+      "date": "2026-12-19T07:37:05Z",
+      "tintColor": "#D0E0F0",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/eater-altria/Jellume/releases/tag/direct-v1.29.3+154-g0fae4536f1af"
     },
     {
       "appID": "me.rrmm.douduo",
@@ -3629,17 +3734,6 @@
       "url": "https://github.com/kolbicz/WQFiles/releases/tag/v0.9.75"
     },
     {
-      "appID": "app.altriayu.jellume",
-      "title": "Jellume 1.29.0 · 18 Dec 2026",
-      "identifier": "Jellume-release-direct-v1.29.0+151-g214e5e9854d6",
-      "caption": "Jellume 1.29.0 is available.",
-      "date": "2026-12-18T16:55:44Z",
-      "tintColor": "#D0E0F0",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/eater-altria/Jellume/releases/tag/direct-v1.29.0+151-g214e5e9854d6"
-    },
-    {
       "appID": "com.kdt.livecontainer",
       "title": "LiveContainer+SideStore 3.8.16 · 18 Dec 2026",
       "identifier": "LiveContainer+SideStore-release-nightly",
@@ -3693,6 +3787,17 @@
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AccountAtlas/images/news.webp",
       "notify": true,
       "url": "https://github.com/Ckxkx/account-atlas/releases/tag/v3.0.1"
+    },
+    {
+      "appID": "com.antunes.app",
+      "title": "Antunes 4.3 · 18 Dec 2026",
+      "identifier": "Antunes-release-4.3",
+      "caption": "Antunes 4.3 is available.",
+      "date": "2026-12-18T08:12:56Z",
+      "tintColor": "#222222",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Anyu1014/Antunes/releases/tag/4.3"
     },
     {
       "appID": "me.rrmm.hongguo",
@@ -4289,6 +4394,17 @@
       "url": "https://github.com/claration/feather/releases/tag/v2.10.1"
     },
     {
+      "appID": "com.example.pilinara",
+      "title": "PiliNara 2.2.1 · 09 Dec 2026",
+      "identifier": "PiliNara-release-2.2.1",
+      "caption": "PiliNara 2.2.1 is available.",
+      "date": "2026-12-09T05:20:14Z",
+      "tintColor": "#50B070",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PiliNara/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/Starfallan/PiliNara/releases/tag/2.2.1"
+    },
+    {
       "appID": "com.suwayomi.tachideskSorayomi",
       "title": "Tsumiru 1.7.0 · 09 Dec 2026",
       "identifier": "Tsumiru-release-v1.7.0",
@@ -4452,6 +4568,17 @@
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/news.webp",
       "notify": true,
       "url": "https://github.com/suversal/WrapPin/releases/tag/v1.0.29"
+    },
+    {
+      "appID": "app.ehpanda",
+      "title": "EhPanda 3.1.0 · 30 Nov 2026",
+      "identifier": "EhPanda-release-3.1.0",
+      "caption": "EhPanda 3.1.0 is available.",
+      "date": "2026-11-30T09:08:57Z",
+      "tintColor": "#0f766e",
+      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/news.webp",
+      "notify": true,
+      "url": "https://github.com/EhPanda-Team/EhPanda/releases/tag/3.1.0"
     },
     {
       "appID": "com.xycz.simple-live",
@@ -5046,17 +5173,6 @@
       "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/qBitControl/images/news.webp",
       "notify": true,
       "url": "https://github.com/Michael-128/qBitControl/releases/tag/release-1.4.1"
-    },
-    {
-      "appID": "app.ehpanda",
-      "title": "EhPanda 2.8.1 · 20 Jul 2026",
-      "identifier": "EhPanda-release-v2.8.1",
-      "caption": "EhPanda 2.8.1 is available.",
-      "date": "2026-07-20T12:12:04Z",
-      "tintColor": "#0f766e",
-      "imageURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/EhPanda/images/news.webp",
-      "notify": true,
-      "url": "https://github.com/EhPanda-Team/EhPanda/releases/tag/v2.8.1"
     },
     {
       "appID": "com.mafty.dukex",

@@ -44,12 +44,12 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Apollo for Reddit | Apollo-Reborn build with Liquid Glass patch | `4.2.1` | iOS 15.0 |
 | APP | iOS 应用下载与签名工具 | `3.2.5` | iOS 16.4 |
 | Applesauce | A playful emulator for iOS | `0.4.2` | iOS 15.0 |
-| ARMSX2 | PlayStation 2 emulator for ARM64 | `2.6.1-nightly.20261214.0451` | iOS 17.0 |
+| ARMSX2 | PlayStation 2 emulator for ARM64 | `2.7.0-nightly.20261220.1041` | iOS 17.0 |
 | Asspp | The ultimate multi-region App Store manager | `4.2.0` | iOS 17.0 |
 | BCD | Windows games on iPhone and iPad | `0.1.1023` | iOS 18.0 |
 | Beans Music | 使用 SwiftUI 开发的多平台音乐播放器 | `1.6.6` | iOS 15.0 |
-| BiliFast | BiliBili 第三方客户端，还是熟悉的味道，就是快了亿点点 | `1.6.1` | iOS 26.0 |
-| BiliSail | 专注观看体验的跨平台 BiliBili 第三方客户端 | `1.3.3` | iOS 15.0 |
+| BiliFast | BiliBili 第三方客户端，还是熟悉的味道，就是快了亿点点 | `1.6.2` | iOS 26.0 |
+| BiliSail | 专注观看体验的跨平台 BiliBili 第三方客户端 | `1.3.4` | iOS 15.0 |
 | BiliSponsorBlock | 官方BiliBili iOS App 的 SponsorBlock 空降助手插件 | `9.10.0` | iOS 15.0 |
 | BitChord | Open-source YouTube Music client for iPhone and iPad | `1.3` | iOS 17.0 |
 | Breeze | 使用 Flutter 开发的插件化漫画阅读器 | `3.1.4` | iOS 15.0 |
@@ -64,7 +64,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | DLiPA | Download, install and share App Store IPAs | `1.4` | iOS 13.0 |
 | Doer | A native iOS client for Linux.do | `1.8.8.1` | iOS 15.0 |
 | DolphiniOS | GameCube and Wii emulator for iOS/iPadOS | `5.0.0b6` | iOS 14.0 |
-| DouDuo | 原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad | `3.0.6` | iOS 26.0 |
+| DouDuo | 原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad | `3.1.0` | iOS 26.0 |
 | DSMgr | 面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4 | `1.8.4` | iOS 15.0 |
 | DukeX | Original Xbox emulation for iOS | `1.0.2` | iOS 16.0 |
 | Dusklight | A native port of a classic adventure | `2.0.4` | iOS 14.0 |
@@ -131,7 +131,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | PiliNara | 基于 PiliPlus 的第三方 Fork，加入个人定制改动 | `2.2.1` | iOS 15.0 |
 | PiliPlus | 使用Flutter开发的BiliBili第三方客户端 | `2.2.1` | iOS 14.0 |
 | PixAP | 专为 iPhone 和 iPad 打造的原生 Pixiv 客户端 | `2.4.3` | iOS 26.0 |
-| Pixiv-SwiftUI | 基于 SwiftUI 的 Pixiv 第三方客户端 | `0.16.3` | iOS 17.0 |
+| Pixiv-SwiftUI | 基于 SwiftUI 的 Pixiv 第三方客户端 | `0.17.0` | iOS 17.0 |
 | Playport | PC games on your iPhone. Natively, no streaming. | `0.5.0` | iOS 26.0 |
 | PSX3IOS | PlayStation 3 emulator for iPhone and iPad | `0.2.7-beta` | iOS 15.0 |
 | PureLive | 基于 Flutter 的开源多平台直播聚合播放器 | `3.1.19` | iOS 15.6 |
@@ -144,7 +144,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Rush Hours | Slide the cars, free the red one. | `2.2.2` | iOS 16.4 |
 | RyukSign | On-device iOS app signer and installer | `4.5.0` | iOS 16.0 |
 | SceneBox | Torrent streaming client | `1.0.4` | iOS 18.0 |
-| ServerBox | Monitor and manage Linux, Unix, and Windows servers | `1.0.2129` | iOS 15.0 |
+| ServerBox | Monitor and manage Linux, Unix, and Windows servers | `1.0.2155` | iOS 15.0 |
 | Shirox | Personal anime and manga library manager for iOS | `1.0.6` | iOS 15.0 |
 | SideStore | Untethered alternative app store for iOS | `0.7.0-20261027.1507+cd260851` | iOS 15.0 |
 | Silverphase | 面向 iPhone 与 iPad 的原生胶片与印相模拟器 | `1.1.1` | iOS 18.0 |

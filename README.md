@@ -42,7 +42,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Animeko | 一站式弹幕追番平台 | `6.4.1` | iOS 14.0 |
 | Antunes | 聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端 | `4.7` | iOS 16.0 |
 | Apollo for Reddit | Apollo-Reborn build with Liquid Glass patch | `4.2.1` | iOS 15.0 |
-| APP | iOS 应用下载与签名工具 | `3.2.9` | iOS 16.4 |
+| APP | iOS 应用下载与签名工具 | `3.3.0` | iOS 16.4 |
 | Applesauce | A playful emulator for iOS | `0.4.2` | iOS 15.0 |
 | ARMSX2 | PlayStation 2 emulator for ARM64 | `2.7.0-nightly.20261220.1041` | iOS 17.0 |
 | Asspp | The ultimate multi-region App Store manager | `4.2.0` | iOS 17.0 |
@@ -56,7 +56,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | CarCanvas | Custom CarPlay wallpapers | `3.0.4` | iOS 16.0 |
 | CarWithin | 在 iPhone 上运行并操作 CarPlay | `1.2.2` | iOS 16.0 |
 | Chance | Imageboard browser for iOS and Android | `1.2.9` | iOS 15.0 |
-| cilicili | 使用 SwiftUI 开发的BiliBili第三方客户端 | `2.2.3` | iOS 26.1 |
+| cilicili | 使用 SwiftUI 开发的BiliBili第三方客户端 | `2.2.4` | iOS 26.1 |
 | Cloudn | 网盘分享与短视频高速解析下载 | `1.4.2` | iOS 17.0 |
 | CoolapkDesktop | 非官方酷安第三方客户端 | `1.51.2` | iOS 14.0 |
 | D2R Mobile | Play Diablo II: Resurrected on iPhone and iPad | `1.0` | iOS 26.0 |
@@ -64,8 +64,8 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | DLiPA | Download, install and share App Store IPAs | `1.4` | iOS 13.0 |
 | Doer | A native iOS client for Linux.do | `1.8.8.1` | iOS 15.0 |
 | DolphiniOS | GameCube and Wii emulator for iOS/iPadOS | `5.0.0b6` | iOS 14.0 |
-| DouDuo | 原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad | `3.1.1` | iOS 26.0 |
-| DSMgr | 面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4 | `1.8.4` | iOS 15.0 |
+| DouDuo | 原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad | `3.1.2` | iOS 26.0 |
+| DSMgr | 面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4 | `1.8.7` | iOS 15.0 |
 | DukeX | Original Xbox emulation for iOS | `1.0.2` | iOS 16.0 |
 | Dusklight | A native port of a classic adventure | `2.0.4` | iOS 14.0 |
 | Dylix | iPhone / iPad 上的 AI 插件开发工作台 | `1.1.4` | iOS 15.0 |
@@ -77,7 +77,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Fathom | x86-64 PC emulator for iOS | `1.0.0` | iOS 18.0 |
 | Feather | On-device signing application | `2.10.1` | iOS 16.0 |
 | Fladder | A cross-platform Jellyfin frontend built on Flutter | `0.12.1` | iOS 15.0 |
-| GestaltX | MobileGestalt editor for iOS 27 with region-code tweaks and presets | `1.1.1` | iOS 26.0 |
+| GestaltX | MobileGestalt editor for iOS 27 with region-code tweaks and presets | `1.2.0` | iOS 26.0 |
 | Getipa | 轻量版 iOS IPA 商店客户端 | `1.5.7` | iOS 16.0 |
 | Ghost Remote | Open terminals on your other iGhostVT devices | `1.7.4` | iOS 15.0 |
 | GlobalRefresh | 基于 iOS 画中画的悬浮窗高刷辅助工具 | `1.1.2` | iOS 15.0 |
@@ -161,10 +161,10 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | TwinDesk | Use your iPhone and your computers as one desk | `3.3.5` | iOS 16.0 |
 | Unbound | A client modification for Discord on mobile. | `355.0_1.13.2` | iOS 16.0 |
 | UTM | Virtual machines for iOS | `5.0.9-2` | iOS 14.0 |
-| VeneraNext | 跨平台漫画阅读器 | `1.20.2` | iOS 14.0 |
+| VeneraNext | 跨平台漫画阅读器 | `1.21.0` | iOS 14.0 |
 | VRCM | Bring your VRChat social life to your phone | `1.1.6` | iOS 15.3 |
 | WCLab | 在 iPhone 上开关微信灰度实验 | `2.0.5` | iOS 16.0 |
-| WQ Files | File manager for iOS 26 and 27 (worse_query) | `0.9.80` | iOS 26.0 |
+| WQ Files | File manager for iOS 26 and 27 (worse_query) | `0.9.90` | iOS 26.0 |
 | WQGuard | iOS 沙盒越权检测与侧载 IPA 审查工具 | `1.3.7` | iOS 16.0 |
 | WQManager | 无需越狱的 App 数据备份与缓存清理工具 | `0.7.2` | iOS 26.0 |
 | WQToolkit | File browser and maintenance panel for your own app containers | `1.0` | iOS 27.0 |

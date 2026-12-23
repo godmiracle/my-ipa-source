@@ -40,7 +40,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | AniCh | 支持超分辨率的在线动漫弹幕播放器 | `1.5.32` | iOS 12.0 |
 | AnimeFlow | 跨平台动漫视频播放器，支持多数据源、实时 4K 超分辨率与弹幕 | `2.8.1` | iOS 15.0 |
 | Animeko | 一站式弹幕追番平台 | `6.4.1` | iOS 14.0 |
-| Antunes | 聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端 | `4.7` | iOS 16.0 |
+| Antunes | 聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端 | `4.8` | iOS 16.0 |
 | Apollo for Reddit | Apollo-Reborn build with Liquid Glass patch | `4.2.1` | iOS 15.0 |
 | APP | iOS 应用下载与签名工具 | `3.3.0` | iOS 16.4 |
 | Applesauce | A playful emulator for iOS | `0.4.2` | iOS 15.0 |
@@ -71,20 +71,20 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Dylix | iPhone / iPad 上的 AI 插件开发工作台 | `1.1.4` | iOS 15.0 |
 | EhPanda | An unofficial E-Hentai App for iOS built with SwiftUI & TCA | `3.1.0` | iOS 27.0 |
 | EmuPC | Play the Windows games you own | `2.1.3` | iOS 17.0 |
-| Erosion-CN | iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱 | `1.0.11` | iOS 26.0 |
+| Erosion-CN | iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱 | `1.0.12` | iOS 26.0 |
 | EscapeOS | On-device file browser and backup tool for another app's Data container | `0.3.2` | iOS 26.0 |
 | Facet | Customize Apple Wallet card faces, app icons and iOS system features | `0.2.6` | iOS 16.0 |
 | Fathom | x86-64 PC emulator for iOS | `1.0.0` | iOS 18.0 |
 | Feather | On-device signing application | `2.10.1` | iOS 16.0 |
 | Fladder | A cross-platform Jellyfin frontend built on Flutter | `0.12.1` | iOS 15.0 |
-| GestaltX | MobileGestalt editor for iOS 27 with region-code tweaks and presets | `1.2.0` | iOS 26.0 |
+| GestaltX | MobileGestalt editor for iOS 27 with region-code tweaks and presets | `1.2.4` | iOS 26.0 |
 | Getipa | 轻量版 iOS IPA 商店客户端 | `1.5.7` | iOS 16.0 |
 | Ghost Remote | Open terminals on your other iGhostVT devices | `1.7.4` | iOS 15.0 |
 | GlobalRefresh | 基于 iOS 画中画的悬浮窗高刷辅助工具 | `1.1.2` | iOS 15.0 |
 | GuoDuo | 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad | `2.0` | iOS 18.4 |
 | Hackers | A native Hacker News reader for iPhone and iPad | `5.6.4` | iOS 26.0 |
 | HermesEnabler | Enable Hermès Watch Faces on any Apple Watch | `1.0` | iOS 17.0 |
-| HGhubX | 按需接入第三方插件与站点订阅的纯壳视频客户端 | `3.9.2` | iOS 15.0 |
+| HGhubX | 按需接入第三方插件与站点订阅的纯壳视频客户端 | `3.9.3` | iOS 15.0 |
 | Husk | Android app launcher for iOS | `3.4` | iOS 16.4 |
 | iBuilder | Switch games, built on your iPhone | `0.2.6` | iOS 26.0 |
 | iDeck | Steam Big Picture on iPhone and iPad | `0.1.3` | iOS 26.0 |
@@ -94,7 +94,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Iridium | Experimental Windows-game runtime for iPhone and iPad | `0.2.0` | iOS 18.0 |
 | iTorrent | Torrent client for iOS | `2.3.0-1` | iOS 16.0 |
 | i短剧 | 免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 | `1.0.37` | iOS 16.0 |
-| Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.30.2` | iOS 15.0 |
+| Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.30.3` | iOS 15.0 |
 | Kazumi | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 Flutter 实现。 | `2.5.1` | iOS 13.0 |
 | Kazumi-Swift | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。 | `3.2.1` | iOS 26.0 |
 | KMusic | 基于 SwiftUI 的多源音乐聚合播放器 | `2.3.0` | iOS 14.0 |
@@ -118,7 +118,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.1.5` | iOS 17.0 |
 | MoviePilotLite | MoviePilot 移动端，基于 Flutter 实现 | `1.3.3` | iOS 15.0 |
 | Musly | Free Navidrome client & Subsonic music player | `2.1.0` | iOS 15.0 |
-| MyDouyin | 开源原生十合一视频、直播、小说与有声书客户端 | `0.4.11` | iOS 17.0 |
+| MyDouyin | 开源原生十合一视频、直播、小说与有声书客户端 | `0.4.12` | iOS 17.0 |
 | NeoFreeBird | Modified Twitter with classic branding and QoL tweaks | `12.53` | iOS 15.0 |
 | NusaNX | Convert Switch game containers into native iOS/iPadOS apps on device | `NusaNX-0.4` | iOS 15.0 |
 | Nuvio | Open-source media client for your own sources | `1.0.1` | iOS 16.1 |
@@ -131,15 +131,15 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Pikapika | 跨平台漫画浏览器，支持 iOS、Android、macOS、Windows 和 Linux | `1.8.32` | iOS 12.0 |
 | PiliNara | 基于 PiliPlus 的第三方 Fork，加入个人定制改动 | `2.2.1` | iOS 15.0 |
 | PiliPlus | 使用Flutter开发的BiliBili第三方客户端 | `2.2.1` | iOS 14.0 |
-| PixAP | 专为 iPhone 和 iPad 打造的原生 Pixiv 客户端 | `2.4.4` | iOS 26.0 |
+| PixAP | 专为 iPhone 和 iPad 打造的原生 Pixiv 客户端 | `3.0.0` | iOS 26.0 |
 | Pixiv-SwiftUI | 基于 SwiftUI 的 Pixiv 第三方客户端 | `0.17.2` | iOS 17.0 |
 | Playport | PC games on your iPhone. Natively, no streaming. | `0.5.0` | iOS 26.0 |
 | PSX3IOS | PlayStation 3 emulator for iPhone and iPad | `0.2.7-beta` | iOS 15.0 |
 | PureLive | 基于 Flutter 的开源多平台直播聚合播放器 | `3.1.19` | iOS 15.6 |
 | qBitControl | Remote client for qBittorrent | `1.4.1` | iOS 16.0 |
-| Recon Bolt Revived | Open-source Valorant companion for iOS | `2.6.1` | iOS 16.0 |
+| Recon Bolt Revived | Open-source Valorant companion for iOS | `2.7` | iOS 16.0 |
 | RepoPocket | 在 iPhone、iPad 上浏览 GitHub 与管理 Git 项目 | `1.2.9` | iOS 15.0 |
-| RewindBox | Emulation frontend for iPhone and iPad | `0.0.11` | iOS 18.0 |
+| RewindBox | Emulation frontend for iPhone and iPad | `0.0.12` | iOS 18.0 |
 | Rich4Renew | 大富翁4 高清重制版，新增歌舞伎町地图与大富豪模式 | `1.4.2` | iOS 15.0 |
 | Roam Control | Choose, test and move your iPhone's reported location | `0.9.9` | iOS 27.0 |
 | Rush Hours | Slide the cars, free the red one. | `2.2.2` | iOS 16.4 |
@@ -162,10 +162,10 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Unbound | A client modification for Discord on mobile. | `355.0_1.13.2` | iOS 16.0 |
 | UTM | Virtual machines for iOS | `5.0.9-2` | iOS 14.0 |
 | VeneraNext | 跨平台漫画阅读器 | `1.21.0` | iOS 14.0 |
-| VRCM | Bring your VRChat social life to your phone | `1.1.6` | iOS 15.3 |
+| VRCM | Bring your VRChat social life to your phone | `1.1.7` | iOS 15.3 |
 | WCLab | 在 iPhone 上开关微信灰度实验 | `2.0.5` | iOS 16.0 |
 | WQ Files | File manager for iOS 26 and 27 (worse_query) | `0.9.90` | iOS 26.0 |
-| WQGuard | iOS 沙盒越权检测与侧载 IPA 审查工具 | `1.3.7` | iOS 16.0 |
+| WQGuard | iOS 沙盒越权检测与侧载 IPA 审查工具 | `1.4.0` | iOS 16.0 |
 | WQManager | 无需越狱的 App 数据备份与缓存清理工具 | `0.7.2` | iOS 26.0 |
 | WQToolkit | File browser and maintenance panel for your own app containers | `1.0` | iOS 27.0 |
 | WrapPin | 本机虚拟定位与步行路线测试工具 | `1.0.29` | iOS 18.0 |

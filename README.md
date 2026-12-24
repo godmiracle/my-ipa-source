@@ -26,7 +26,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 已配置的 GitHub Releases 仓库同步而变化。
 
 <!-- BEGIN GENERATED APP LIST -->
-当前源收录 **145** 个应用；版本信息来自 AltGallery 与已配置的 GitHub Releases 仓库。
+当前源收录 **146** 个应用；版本信息来自 AltGallery 与已配置的 GitHub Releases 仓库。
 
 | 应用 | 简介 | 当前版本 | 最低系统 |
 | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Animeko | 一站式弹幕追番平台 | `6.4.1` | iOS 14.0 |
 | Antunes | 聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端 | `4.9` | iOS 16.0 |
 | Apollo for Reddit | Apollo-Reborn build with Liquid Glass patch | `4.2.1` | iOS 15.0 |
-| APP | iOS 应用下载与签名工具 | `3.3.0` | iOS 16.4 |
+| APP | iOS 应用下载与签名工具 | `3.3.1` | iOS 16.4 |
 | Applesauce | A playful emulator for iOS | `0.4.2` | iOS 15.0 |
 | ARMSX2 | PlayStation 2 emulator for ARM64 | `2.7.0-nightly.20261220.1041` | iOS 17.0 |
 | Asspp | The ultimate multi-region App Store manager | `4.2.0` | iOS 17.0 |
@@ -58,20 +58,20 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Chance | Imageboard browser for iOS and Android | `1.2.9` | iOS 15.0 |
 | cilicili | 使用 SwiftUI 开发的BiliBili第三方客户端 | `2.2.4` | iOS 26.1 |
 | Cloudn | 网盘分享与短视频高速解析下载 | `1.4.2` | iOS 17.0 |
-| CoolapkDesktop | 非官方酷安第三方客户端 | `1.51.2` | iOS 14.0 |
+| CoolapkDesktop | 非官方酷安第三方客户端 | `1.51.3` | iOS 14.0 |
 | D2R Mobile | Play Diablo II: Resurrected on iPhone and iPad | `1.0` | iOS 26.0 |
 | Dartotsu | Multiplatform anime and manga tracking client | `1.2.2` | iOS 15.0 |
 | DLiPA | Download, install and share App Store IPAs | `1.4` | iOS 13.0 |
 | Doer | A native iOS client for Linux.do | `1.8.8.1` | iOS 15.0 |
 | DolphiniOS | GameCube and Wii emulator for iOS/iPadOS | `5.0.0b6` | iOS 14.0 |
 | DouDuo | 原生 SwiftUI 第三方抖音客户端，适配折叠屏与 iPad | `3.1.2` | iOS 26.0 |
-| DSMgr | 面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4 | `1.8.7` | iOS 15.0 |
+| DSMgr | 面向 Synology NAS 的跨平台管理客户端，适配 DSM 7.3 / 7.4 | `1.8.8` | iOS 15.0 |
 | DukeX | Original Xbox emulation for iOS | `1.0.2` | iOS 16.0 |
 | Dusklight | A native port of a classic adventure | `2.0.4` | iOS 14.0 |
 | Dylix | iPhone / iPad 上的 AI 插件开发工作台 | `1.1.4` | iOS 15.0 |
 | EhPanda | An unofficial E-Hentai App for iOS built with SwiftUI & TCA | `3.1.0` | iOS 27.0 |
 | EmuPC | Play the Windows games you own | `2.1.3` | iOS 17.0 |
-| Erosion-CN | iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱 | `1.0.17` | iOS 26.0 |
+| Erosion-CN | iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱 | `1.0.19` | iOS 26.0 |
 | EscapeOS | On-device file browser and backup tool for another app's Data container | `0.3.2` | iOS 26.0 |
 | Facet | Customize Apple Wallet card faces, app icons and iOS system features | `0.2.6` | iOS 16.0 |
 | Fathom | x86-64 PC emulator for iOS | `1.0.0` | iOS 18.0 |
@@ -83,6 +83,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | GlobalRefresh | 基于 iOS 画中画的悬浮窗高刷辅助工具 | `1.1.2` | iOS 15.0 |
 | GuoDuo | 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad | `2.0` | iOS 18.4 |
 | Hackers | A native Hacker News reader for iPhone and iPad | `5.6.4` | iOS 26.0 |
+| HDmanager | Hotd0g-powered app data manager and cleaner for iOS 16+ | `0.7.3` | iOS 16.0 |
 | HermesEnabler | Enable Hermès Watch Faces on any Apple Watch | `1.0` | iOS 17.0 |
 | HGhubX | 按需接入第三方插件与站点订阅的纯壳视频客户端 | `3.9.3` | iOS 15.0 |
 | Husk | Android app launcher for iOS | `3.4` | iOS 16.4 |
@@ -106,7 +107,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | LiveContainer+SideStore | Run iOS apps without actually installing them! | `3.8.16` | iOS 15.0 |
 | Locus | Free and open-source iPhone location teleport | `1.0.3` | iOS 18.0 |
 | LSX4 | Open-source PS4/PS5 emulator | `128.9955` | iOS 26.0 |
-| Madeira | Windows PC games on your iPhone | `0.2.0` | iOS 17.0 |
+| Madeira | Windows PC games on your iPhone | `0.3.3` | iOS 17.0 |
 | ManicEMU | All-in-one retro game emulator for iOS | `2.1.0` | iOS 15.0 |
 | MD3Music | 基于酷狗音乐 API 的 Material 3 音乐播放器 | `6.2.0` | iOS 15.0 |
 | Melee-PC | Native port of Super Smash Bros. Melee | `0.5.0` | iOS 14.0 |
@@ -114,7 +115,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | MetricMeasurement | CocoaTop-inspired iOS process monitor | `0.1.0` | iOS 26.0 |
 | MiniWatts | Battery, charging and thermal instrument | `1.7.1` | iOS 17.0 |
 | Mori | Client-side media downloader for 16 platforms | `4.10.0` | iOS 14.0 |
-| Mornye | Hi-res music player with downloads | `5.5.5` | iOS 16.0 |
+| Mornye | Hi-res music player with downloads | `5.6.0` | iOS 16.0 |
 | MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.1.5` | iOS 17.0 |
 | MoviePilotLite | MoviePilot 移动端，基于 Flutter 实现 | `1.3.3` | iOS 15.0 |
 | Musly | Free Navidrome client & Subsonic music player | `2.1.0` | iOS 15.0 |
@@ -145,7 +146,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Rush Hours | Slide the cars, free the red one. | `2.2.2` | iOS 16.4 |
 | RyukSign | On-device iOS app signer and installer | `4.5.0` | iOS 16.0 |
 | SceneBox | Torrent streaming client | `1.0.4` | iOS 18.0 |
-| ServerBox | Monitor and manage Linux, Unix, and Windows servers | `1.0.2205` | iOS 15.0 |
+| ServerBox | Monitor and manage Linux, Unix, and Windows servers | `1.0.2209` | iOS 15.0 |
 | Shirox | Personal anime and manga library manager for iOS | `1.0.6` | iOS 15.0 |
 | SideStore | Untethered alternative app store for iOS | `0.7.0-20261027.1507+cd260851` | iOS 15.0 |
 | Silverphase | 面向 iPhone 与 iPad 的原生胶片与印相模拟器 | `1.1.1` | iOS 18.0 |
@@ -164,7 +165,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | VeneraNext | 跨平台漫画阅读器 | `1.21.0` | iOS 14.0 |
 | VRCM | Bring your VRChat social life to your phone | `1.1.7` | iOS 15.3 |
 | WCLab | 在 iPhone 上开关微信灰度实验 | `2.0.5` | iOS 16.0 |
-| WQ Files | File manager for iOS 26 and 27 (worse_query) | `0.9.91` | iOS 26.0 |
+| WQ Files | File manager for iOS 26 and 27 (worse_query) | `0.9.92` | iOS 26.0 |
 | WQGuard | iOS 沙盒越权检测与侧载 IPA 审查工具 | `1.4.2` | iOS 16.0 |
 | WQManager | 无需越狱的 App 数据备份与缓存清理工具 | `0.7.3` | iOS 26.0 |
 | WQToolkit | File browser and maintenance panel for your own app containers | `1.0` | iOS 27.0 |

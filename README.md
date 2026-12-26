@@ -36,7 +36,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | AirCard-iOS | iOS 钱包卡面、锁屏密码键盘与墙纸主题工具 | `1.3.2` | iOS 27.0 |
 | AltStore | Sideload non-notarized apps with AltServer. | `2.3.1` | iOS 17.4 |
 | Andarium | Android on iPhone and iPad | `1.4` | iOS 26.0 |
-| AniBaka | 跨平台番剧聚合、媒体播放与弹幕客户端 | `5.3.0` | iOS 13.0 |
+| AniBaka | 跨平台番剧聚合、媒体播放与弹幕客户端 | `5.3.1` | iOS 13.0 |
 | AniCh | 支持超分辨率的在线动漫弹幕播放器 | `1.5.32` | iOS 12.0 |
 | AnimeFlow | 跨平台动漫视频播放器，支持多数据源、实时 4K 超分辨率与弹幕 | `2.8.1` | iOS 15.0 |
 | Animeko | 一站式弹幕追番平台 | `6.4.1` | iOS 14.0 |

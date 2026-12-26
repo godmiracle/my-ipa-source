@@ -42,7 +42,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Animeko | 一站式弹幕追番平台 | `6.4.1` | iOS 14.0 |
 | Antunes | 聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端 | `5.2` | iOS 16.0 |
 | Apollo for Reddit | Apollo-Reborn build with Liquid Glass patch | `4.3.0` | iOS 15.0 |
-| APP | iOS 应用下载与签名工具 | `3.3.2` | iOS 16.4 |
+| APP | iOS 应用下载与签名工具 | `3.3.4` | iOS 16.4 |
 | Applesauce | A playful emulator for iOS | `0.4.2` | iOS 15.0 |
 | ARMSX2 | PlayStation 2 emulator for ARM64 | `2.7.0-nightly.20261220.1041` | iOS 17.0 |
 | Asspp | The ultimate multi-region App Store manager | `4.2.0` | iOS 17.0 |
@@ -82,7 +82,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Ghost Remote | Open terminals on your other iGhostVT devices | `1.7.5` | iOS 15.0 |
 | GlobalRefresh | 基于 iOS 画中画的悬浮窗高刷辅助工具 | `1.1.2` | iOS 15.0 |
 | GuoDuo | 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad | `2.2` | iOS 18.4 |
-| Hackers | A native Hacker News reader for iPhone and iPad | `5.6.4` | iOS 26.0 |
+| Hackers | A native Hacker News reader for iPhone and iPad | `5.7.0` | iOS 26.0 |
 | HDmanager | Hotd0g-powered app data manager and cleaner for iOS 16+ | `0.7.3` | iOS 16.0 |
 | HermesEnabler | Enable Hermès Watch Faces on any Apple Watch | `1.0` | iOS 17.0 |
 | HGhubX | 按需接入第三方插件与站点订阅的纯壳视频客户端 | `3.9.3` | iOS 15.0 |
@@ -97,7 +97,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | i短剧 | 免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 | `1.0.38` | iOS 16.0 |
 | Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.30.4` | iOS 15.0 |
 | Kazumi | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 Flutter 实现。 | `2.5.1` | iOS 13.0 |
-| Kazumi-Swift | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。 | `3.2.1` | iOS 26.0 |
+| Kazumi-Swift | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。 | `3.2.2` | iOS 26.0 |
 | KMusic | 基于 SwiftUI 的多源音乐聚合播放器 | `2.3.0` | iOS 14.0 |
 | Kumone | 原生 NetEase Cloud Music iOS 客户端（雲の音） | `0.4.2` | iOS 16.0 |
 | LightNovelShelf | 轻书架官方 Flutter 客户端 | `1.13.3` | iOS 15.0 |
@@ -108,7 +108,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Locus | Free and open-source iPhone location teleport | `1.0.3` | iOS 18.0 |
 | LSX4 | Open-source PS4/PS5 emulator | `128.9955` | iOS 26.0 |
 | Luma Music | Your music, beautifully | `1.0` | iOS 18.6 |
-| Madeira | Windows PC games on your iPhone | `0.3.6` | iOS 17.0 |
+| Madeira | Windows PC games on your iPhone | `0.3.13` | iOS 17.0 |
 | ManicEMU | All-in-one retro game emulator for iOS | `2.1.0` | iOS 15.0 |
 | MD3Music | 基于酷狗音乐 API 的 Material 3 音乐播放器 | `6.4.1` | iOS 15.0 |
 | Melee-PC | Native port of Super Smash Bros. Melee | `0.5.0` | iOS 14.0 |
@@ -117,10 +117,10 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | MiniWatts | Battery, charging and thermal instrument | `1.8.0` | iOS 17.0 |
 | Mori | Client-side media downloader for 16 platforms | `4.10.0` | iOS 14.0 |
 | Mornye | Hi-res music player with downloads | `5.6.0` | iOS 16.0 |
-| MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.1.6` | iOS 17.0 |
+| MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.2.0` | iOS 17.0 |
 | MoviePilotLite | MoviePilot 移动端，基于 Flutter 实现 | `1.3.3` | iOS 15.0 |
 | Musly | Free Navidrome client & Subsonic music player | `2.1.0` | iOS 15.0 |
-| MyDouyin | 开源原生十合一视频、直播、小说与有声书客户端 | `0.4.18` | iOS 17.0 |
+| MyDouyin | 开源原生十合一视频、直播、小说与有声书客户端 | `0.4.19` | iOS 17.0 |
 | NeoFreeBird | Modified Twitter with classic branding and QoL tweaks | `12.53` | iOS 15.0 |
 | NusaNX | Convert Switch game containers into native iOS/iPadOS apps on device | `NusaNX-0.5.1` | iOS 15.0 |
 | Nuvio | Open-source media client for your own sources | `1.0.1` | iOS 16.1 |
@@ -132,7 +132,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Photos Backup | On-device Google Photos backup | `0.4.1` | iOS 15.0 |
 | Pikapika | 跨平台漫画浏览器，支持 iOS、Android、macOS、Windows 和 Linux | `1.8.32` | iOS 12.0 |
 | PiliNara | 基于 PiliPlus 的第三方 Fork，加入个人定制改动 | `2.2.2` | iOS 15.0 |
-| PiliPlus | 使用Flutter开发的BiliBili第三方客户端 | `2.2.1` | iOS 14.0 |
+| PiliPlus | 使用Flutter开发的BiliBili第三方客户端 | `2.2.2` | iOS 14.0 |
 | PixAP | 专为 iPhone 和 iPad 打造的原生 Pixiv 客户端 | `3.0.2` | iOS 26.0 |
 | Pixiv-SwiftUI | 基于 SwiftUI 的 Pixiv 第三方客户端 | `0.17.2` | iOS 17.0 |
 | Playport | PC games on your iPhone. Natively, no streaming. | `0.5.0` | iOS 26.0 |

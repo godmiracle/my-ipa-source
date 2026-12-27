@@ -26,7 +26,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 已配置的 GitHub Releases 仓库同步而变化。
 
 <!-- BEGIN GENERATED APP LIST -->
-当前源收录 **147** 个应用；版本信息来自 AltGallery 与已配置的 GitHub Releases 仓库。
+当前源收录 **148** 个应用；版本信息来自 AltGallery 与已配置的 GitHub Releases 仓库。
 
 | 应用 | 简介 | 当前版本 | 最低系统 |
 | --- | --- | --- | --- |
@@ -71,6 +71,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Dylix | iPhone / iPad 上的 AI 插件开发工作台 | `1.1.4` | iOS 15.0 |
 | EhPanda | An unofficial E-Hentai App for iOS built with SwiftUI & TCA | `3.1.0` | iOS 27.0 |
 | EmuPC | Play the Windows games you own | `2.1.3` | iOS 17.0 |
+| ePhone | Run virtual phones on your iPhone or iPad | `2.2.6` | iOS 15.0 |
 | Erosion-CN | iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱 | `1.0.19` | iOS 26.0 |
 | EscapeOS | On-device file browser and backup tool for another app's Data container | `0.3.2` | iOS 26.0 |
 | Facet | Customize Apple Wallet card faces, app icons and iOS system features | `0.2.6` | iOS 16.0 |
@@ -81,12 +82,12 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Getipa | 轻量版 iOS IPA 商店客户端 | `1.5.9` | iOS 16.0 |
 | Ghost Remote | Open terminals on your other iGhostVT devices | `1.7.5` | iOS 15.0 |
 | GlobalRefresh | 基于 iOS 画中画的悬浮窗高刷辅助工具 | `1.1.2` | iOS 15.0 |
-| GuoDuo | 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad | `2.2` | iOS 18.4 |
+| GuoDuo | 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad | `2.3` | iOS 18.4 |
 | Hackers | A native Hacker News reader for iPhone and iPad | `5.7.0` | iOS 26.0 |
 | HDmanager | Hotd0g-powered app data manager and cleaner for iOS 16+ | `0.7.3` | iOS 16.0 |
 | HermesEnabler | Enable Hermès Watch Faces on any Apple Watch | `1.0` | iOS 17.0 |
 | HGhubX | 按需接入第三方插件与站点订阅的纯壳视频客户端 | `3.10.0` | iOS 15.0 |
-| Husk | Android app launcher for iOS | `3.4` | iOS 16.4 |
+| Husk | Android app launcher for iOS | `3.5` | iOS 16.4 |
 | iBuilder | Switch games, built on your iPhone | `0.2.7` | iOS 26.0 |
 | iDeck | Steam Big Picture on iPhone and iPad | `0.1.3` | iOS 26.0 |
 | iPadn | 下载 App Store 的历史版本与已下架应用 | `2.3.5` | iOS 17.0 |
@@ -104,7 +105,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | LiLite | 轻盈顺滑的第三方BiliBili客户端 | `1.0.80` | iOS 17.0 |
 | LinuxRunner | Run ARM64 Linux apps and desktops on iOS | `1.0.1` | iOS 15.0 |
 | LiquidGlassHelper | 为多款 iPhone 应用开启液态玻璃界面 | `1.0.6` | iOS 17.0 |
-| LiveContainer+SideStore | Run iOS apps without actually installing them! | `3.8.16` | iOS 15.0 |
+| LiveContainer+SideStore | Run iOS apps without actually installing them! | `3.8.18` | iOS 15.0 |
 | Locus | Free and open-source iPhone location teleport | `1.0.3` | iOS 18.0 |
 | LSX4 | Open-source PS4/PS5 emulator | `128.9955` | iOS 26.0 |
 | Luma Music | Your music, beautifully | `1.0` | iOS 18.6 |
@@ -117,7 +118,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | MiniWatts | Battery, charging and thermal instrument | `1.8.0` | iOS 17.0 |
 | Mori | Client-side media downloader for 16 platforms | `4.10.0` | iOS 14.0 |
 | Mornye | Hi-res music player with downloads | `5.6.0` | iOS 16.0 |
-| MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.2.0` | iOS 17.0 |
+| MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.2.1` | iOS 17.0 |
 | MoviePilotLite | MoviePilot 移动端，基于 Flutter 实现 | `1.3.3` | iOS 15.0 |
 | Musly | Free Navidrome client & Subsonic music player | `2.1.0` | iOS 15.0 |
 | MyDouyin | 开源原生十合一视频、直播、小说与有声书客户端 | `0.4.19` | iOS 17.0 |

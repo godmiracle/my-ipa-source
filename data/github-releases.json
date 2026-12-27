@@ -58,58 +58,58 @@
     "raoxwup/haka_comic": {
       "releases": [
         {
-          "id": 471975286,
-          "tag_name": "1.2.9",
-          "published_at": "2026-12-07T08:11:32Z",
-          "created_at": "2026-12-07T07:52:13Z",
+          "id": 499565243,
+          "tag_name": "1.2.10",
+          "published_at": "2026-12-27T13:23:18Z",
+          "created_at": "2026-12-27T12:53:15Z",
           "prerelease": false,
           "draft": false,
-          "body": "- 修复更新后旧版已下载漫画无法打开的问题 #189。\n- 加入 F-Droid 上架所需的商店资料 #186，感谢 @Freed-Wu。",
+          "body": "- 新增一键注册，懒得填写或者注册总失败的可以试试，注册成功后记得保存账号密码 #195 #196\r\n- 新增官方的另外5个分流节点，支持线路测速，原「API切换」更名为「线路切换」，建议非必要不要使用分流1，经过测试分流1很多漫画的图片无法正常加载 #199\r\n- 「我的下载」新增按标题搜索，已下载的漫画追加下载新章节时会更新排序 #178\r\n- 阅读页底部工具栏增加当前章节跟页码显示 #177 \r\n- 修复连续分页模式下因屏蔽的漫画过多导致无法加载下一页的问题 #187\r\n- 修复部分用户「我的」页面始终显示加载失败的问题 #194\r\n- 修复排行榜点赞数显示为0或不准确的问题 #197，感谢 @alei37\r\n- 修复连续点击下载全部或发送评论时可能导致页面异常返回的问题 #178 \r\n\r\n另外新建了一个 [Telegram 群](https://t.me/+lPKntXmOl1g5MGE1)，有兴趣的可以进来交流一下，反馈问题或者提建议也可以。",
           "assets": [
             {
-              "name": "app-arm64-v8a-release-v1.2.9.apk",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/app-arm64-v8a-release-v1.2.9.apk",
-              "size": 14975890
+              "name": "app-arm64-v8a-release-v1.2.10.apk",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.10/app-arm64-v8a-release-v1.2.10.apk",
+              "size": 14998474
             },
             {
-              "name": "app-armeabi-v7a-release-v1.2.9.apk",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/app-armeabi-v7a-release-v1.2.9.apk",
-              "size": 14655130
+              "name": "app-armeabi-v7a-release-v1.2.10.apk",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.10/app-armeabi-v7a-release-v1.2.10.apk",
+              "size": 14682018
             },
             {
-              "name": "app-universal-release-v1.2.9.apk",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/app-universal-release-v1.2.9.apk",
-              "size": 39829694
+              "name": "app-universal-release-v1.2.10.apk",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.10/app-universal-release-v1.2.10.apk",
+              "size": 39902362
             },
             {
-              "name": "app-x86_64-release-v1.2.9.apk",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/app-x86_64-release-v1.2.9.apk",
-              "size": 15411362
+              "name": "app-x86_64-release-v1.2.10.apk",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.10/app-x86_64-release-v1.2.10.apk",
+              "size": 15434726
             },
             {
-              "name": "haka-comic-v1.2.9-amd64.deb",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/haka-comic-v1.2.9-amd64.deb",
-              "size": 16771276
+              "name": "haka-comic-v1.2.10-amd64.deb",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.10/haka-comic-v1.2.10-amd64.deb",
+              "size": 16788540
             },
             {
-              "name": "haka-comic-v1.2.9-arm64.deb",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/haka-comic-v1.2.9-arm64.deb",
-              "size": 15757616
+              "name": "haka-comic-v1.2.10-arm64.deb",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.10/haka-comic-v1.2.10-arm64.deb",
+              "size": 15771652
             },
             {
-              "name": "HaKa.Comic-Setup-v1.2.9.exe",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/HaKa.Comic-Setup-v1.2.9.exe",
-              "size": 15219574
+              "name": "HaKa.Comic-Setup-v1.2.10.exe",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.10/HaKa.Comic-Setup-v1.2.10.exe",
+              "size": 15236329
             },
             {
-              "name": "HaKa.Comic-v1.2.9.dmg",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/HaKa.Comic-v1.2.9.dmg",
-              "size": 28994356
+              "name": "HaKa.Comic-v1.2.10.dmg",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.10/HaKa.Comic-v1.2.10.dmg",
+              "size": 29047401
             },
             {
-              "name": "no-codesign-ios-v1.2.9.ipa",
-              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/no-codesign-ios-v1.2.9.ipa",
-              "size": 12838828
+              "name": "no-codesign-ios-v1.2.10.ipa",
+              "browser_download_url": "https://github.com/raoxwup/haka_comic/releases/download/1.2.10/no-codesign-ios-v1.2.10.ipa",
+              "size": 12867424
             }
           ]
         }

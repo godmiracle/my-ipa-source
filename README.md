@@ -134,7 +134,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Pikapika | 跨平台漫画浏览器，支持 iOS、Android、macOS、Windows 和 Linux | `1.8.32` | iOS 12.0 |
 | PiliNara | 基于 PiliPlus 的第三方 Fork，加入个人定制改动 | `2.2.2` | iOS 15.0 |
 | PiliPlus | 使用Flutter开发的BiliBili第三方客户端 | `2.2.2` | iOS 14.0 |
-| PixAP | 专为 iPhone 和 iPad 打造的原生 Pixiv 客户端 | `3.0.2` | iOS 26.0 |
+| PixAP | 专为 iPhone 和 iPad 打造的原生 Pixiv 客户端 | `3.0.3` | iOS 26.0 |
 | Pixiv-SwiftUI | 基于 SwiftUI 的 Pixiv 第三方客户端 | `0.17.2` | iOS 17.0 |
 | Playport | PC games on your iPhone. Natively, no streaming. | `0.5.0` | iOS 26.0 |
 | PSX3IOS | PlayStation 3 emulator for iPhone and iPad | `0.2.7-beta` | iOS 15.0 |
@@ -177,7 +177,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | ZhihuMinusMinus | 轻量、纯净的第三方知乎客户端 | `0.10.3` | iOS 15.1 |
 | 小浣熊阅读 | 搜书快一点，读书舒服一点 | `0.1.29` | iOS 15.0 |
 | 红果独立版 | 在 iPhone 上发现好剧，随时接着看 | `0.2.2` | iOS 17.0 |
-| HaKa Comic | 第三方哗咔漫画跨平台客户端 | `1.2.9` | iOS 13.0 |
+| HaKa Comic | 第三方哗咔漫画跨平台客户端 | `1.2.10` | iOS 13.0 |
 <!-- END GENERATED APP LIST -->
 
 ## 添加其他应用

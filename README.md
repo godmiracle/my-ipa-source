@@ -40,7 +40,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | AniCh | 支持超分辨率的在线动漫弹幕播放器 | `1.5.32` | iOS 12.0 |
 | AnimeFlow | 跨平台动漫视频播放器，支持多数据源、实时 4K 超分辨率与弹幕 | `2.8.1` | iOS 15.0 |
 | Animeko | 一站式弹幕追番平台 | `6.4.1` | iOS 14.0 |
-| Antunes | 聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端 | `5.2` | iOS 16.0 |
+| Antunes | 聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端 | `5.3` | iOS 16.0 |
 | Apollo for Reddit | Apollo-Reborn build with Liquid Glass patch | `4.3.0` | iOS 15.0 |
 | APP | iOS 应用下载与签名工具 | `3.3.4` | iOS 16.4 |
 | Applesauce | A playful emulator for iOS | `0.4.2` | iOS 15.0 |
@@ -56,7 +56,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | CarCanvas | Custom CarPlay wallpapers | `3.0.4` | iOS 16.0 |
 | CarWithin | 在 iPhone 上运行并操作 CarPlay | `1.3.0` | iOS 16.0 |
 | Chance | Imageboard browser for iOS and Android | `1.2.9` | iOS 15.0 |
-| cilicili | 使用 SwiftUI 开发的BiliBili第三方客户端 | `2.2.4` | iOS 26.1 |
+| cilicili | 使用 SwiftUI 开发的BiliBili第三方客户端 | `2.3` | iOS 26.1 |
 | Cloudn | 网盘分享与短视频高速解析下载 | `1.4.2` | iOS 17.0 |
 | CoolapkDesktop | 非官方酷安第三方客户端 | `1.51.3` | iOS 14.0 |
 | D2R Mobile | Play Diablo II: Resurrected on iPhone and iPad | `1.0` | iOS 26.0 |
@@ -85,7 +85,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Hackers | A native Hacker News reader for iPhone and iPad | `5.7.0` | iOS 26.0 |
 | HDmanager | Hotd0g-powered app data manager and cleaner for iOS 16+ | `0.7.3` | iOS 16.0 |
 | HermesEnabler | Enable Hermès Watch Faces on any Apple Watch | `1.0` | iOS 17.0 |
-| HGhubX | 按需接入第三方插件与站点订阅的纯壳视频客户端 | `3.9.3` | iOS 15.0 |
+| HGhubX | 按需接入第三方插件与站点订阅的纯壳视频客户端 | `3.10.0` | iOS 15.0 |
 | Husk | Android app launcher for iOS | `3.4` | iOS 16.4 |
 | iBuilder | Switch games, built on your iPhone | `0.2.7` | iOS 26.0 |
 | iDeck | Steam Big Picture on iPhone and iPad | `0.1.3` | iOS 26.0 |
@@ -108,7 +108,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Locus | Free and open-source iPhone location teleport | `1.0.3` | iOS 18.0 |
 | LSX4 | Open-source PS4/PS5 emulator | `128.9955` | iOS 26.0 |
 | Luma Music | Your music, beautifully | `1.0` | iOS 18.6 |
-| Madeira | Windows PC games on your iPhone | `0.3.13` | iOS 17.0 |
+| Madeira | Windows PC games on your iPhone | `0.3.23` | iOS 17.0 |
 | ManicEMU | All-in-one retro game emulator for iOS | `2.1.0` | iOS 15.0 |
 | MD3Music | 基于酷狗音乐 API 的 Material 3 音乐播放器 | `6.4.1` | iOS 15.0 |
 | Melee-PC | Native port of Super Smash Bros. Melee | `0.5.0` | iOS 14.0 |
@@ -126,8 +126,8 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Nuvio | Open-source media client for your own sources | `1.0.1` | iOS 16.1 |
 | Opaline | YouTube client for iOS 12+ | `1.13.0` | iOS 12.0 |
 | Open Screen Sharing | Remote desktop client optimized for Mac screen sharing | `1.1.1` | iOS 15.0 |
-| OpenParsec | Open Parsec client for iOS/iPadOS | `2.0.0` | iOS 14.0 |
-| Orca | iPhone client for Orca, the agent development environment | `0.2.0` | iOS 26.0 |
+| OpenParsec | Open Parsec client for iOS/iPadOS | `2.1.0` | iOS 14.0 |
+| Orca | iPhone client for Orca, the agent development environment | `0.2.1` | iOS 26.0 |
 | Orchard | Apple Silicon macOS Ventura running inside an iPhone app | `0.2` | iOS 16.0 |
 | Photos Backup | On-device Google Photos backup | `0.4.1` | iOS 15.0 |
 | Pikapika | 跨平台漫画浏览器，支持 iOS、Android、macOS、Windows 和 Linux | `1.8.32` | iOS 12.0 |
@@ -139,7 +139,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | PSX3IOS | PlayStation 3 emulator for iPhone and iPad | `0.2.7-beta` | iOS 15.0 |
 | PureLive | 基于 Flutter 的开源多平台直播聚合播放器 | `3.1.19` | iOS 15.6 |
 | qBitControl | Remote client for qBittorrent | `1.4.1` | iOS 16.0 |
-| Recon Bolt Revived | Open-source Valorant companion for iOS | `2.7` | iOS 16.0 |
+| Recon Bolt Revived | Open-source Valorant companion for iOS | `2.7.1` | iOS 16.0 |
 | RepoPocket | 在 iPhone、iPad 上浏览 GitHub 与管理 Git 项目 | `1.2.9` | iOS 15.0 |
 | RewindBox | Emulation frontend for iPhone and iPad | `0.0.12` | iOS 18.0 |
 | Rich4Renew | 大富翁4 高清重制版，新增歌舞伎町地图与大富豪模式 | `1.4.2` | iOS 15.0 |

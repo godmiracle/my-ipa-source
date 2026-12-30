@@ -26,7 +26,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 已配置的 GitHub Releases 仓库同步而变化。
 
 <!-- BEGIN GENERATED APP LIST -->
-当前源收录 **149** 个应用；版本信息来自 AltGallery 与已配置的 GitHub Releases 仓库。
+当前源收录 **152** 个应用；版本信息来自 AltGallery 与已配置的 GitHub Releases 仓库。
 
 | 应用 | 简介 | 当前版本 | 最低系统 |
 | --- | --- | --- | --- |
@@ -40,12 +40,13 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | AniCh | 支持超分辨率的在线动漫弹幕播放器 | `1.5.32` | iOS 12.0 |
 | AnimeFlow | 跨平台动漫视频播放器，支持多数据源、实时 4K 超分辨率与弹幕 | `2.8.2` | iOS 15.0 |
 | Animeko | 一站式弹幕追番平台 | `6.5.1` | iOS 14.0 |
-| Antunes | 聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端 | `5.6` | iOS 16.0 |
+| Antunes | 聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端 | `5.7` | iOS 16.0 |
 | Apollo for Reddit | Apollo-Reborn build with Liquid Glass patch | `4.3.0` | iOS 15.0 |
-| APP | iOS 应用下载与签名工具 | `3.3.7` | iOS 16.4 |
+| APP | iOS 应用下载与签名工具 | `3.3.8` | iOS 16.4 |
 | Applesauce | A playful emulator for iOS | `0.4.2` | iOS 15.0 |
 | ARMSX2 | PlayStation 2 emulator for ARM64 | `2.7.0-nightly.20261220.1041` | iOS 17.0 |
 | Asspp | The ultimate multi-region App Store manager | `4.2.0` | iOS 17.0 |
+| Awe | 适配 iPhone Duo 与普通 iPhone 的抖音第三方客户端 | `1.1.2` | iOS 26.0 |
 | Beans Music | 使用 SwiftUI 开发的多平台音乐播放器 | `1.6.6` | iOS 15.0 |
 | BiliFast | BiliBili 第三方客户端，还是熟悉的味道，就是快了亿点点 | `1.6.2` | iOS 26.0 |
 | BiliSail | 专注观看体验的跨平台 BiliBili 第三方客户端 | `1.3.4` | iOS 15.0 |
@@ -56,7 +57,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | CarCanvas | Custom CarPlay wallpapers | `3.0.4` | iOS 16.0 |
 | CarWithin | 在 iPhone 上运行并操作 CarPlay | `1.4.1` | iOS 16.0 |
 | Chance | Imageboard browser for iOS and Android | `1.2.9` | iOS 15.0 |
-| cilicili | 使用 SwiftUI 开发的BiliBili第三方客户端 | `2.3.1` | iOS 26.1 |
+| cilicili | 使用 SwiftUI 开发的BiliBili第三方客户端 | `2.3.2` | iOS 26.1 |
 | Cloudn | 网盘分享与短视频高速解析下载 | `1.4.2` | iOS 17.0 |
 | CoolapkDesktop | 非官方酷安第三方客户端 | `1.52.0` | iOS 14.0 |
 | D2R Mobile | Play Diablo II: Resurrected on iPhone and iPad | `1.0` | iOS 26.0 |
@@ -86,7 +87,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Hackers | A native Hacker News reader for iPhone and iPad | `5.7.0` | iOS 26.0 |
 | HDmanager | Hotd0g-powered app data manager and cleaner for iOS 16+ | `0.7.3` | iOS 16.0 |
 | HermesEnabler | Enable Hermès Watch Faces on any Apple Watch | `1.0` | iOS 17.0 |
-| HGhubX | 按需接入第三方插件与站点订阅的纯壳视频客户端 | `3.10.3` | iOS 15.0 |
+| HGhubX | 按需接入第三方插件与站点订阅的纯壳视频客户端 | `3.10.4` | iOS 15.0 |
 | Husk | Android app launcher for iOS | `3.5.1` | iOS 16.4 |
 | iBuilder | Switch games, built on your iPhone | `0.2.7` | iOS 26.0 |
 | iDeck | Steam Big Picture on iPhone and iPad | `0.1.3` | iOS 26.0 |
@@ -97,10 +98,12 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | iTorrent | Torrent client for iOS | `2.3.0-1` | iOS 16.0 |
 | i短剧 | 免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 | `1.0.39` | iOS 16.0 |
 | Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.32.1` | iOS 15.0 |
+| Jerkgram | An unofficial Telegram client for iOS | `13.5` | iOS 15.0 |
 | Kazumi | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 Flutter 实现。 | `2.5.2` | iOS 13.0 |
 | Kazumi-Swift | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。 | `3.2.3` | iOS 26.0 |
 | KMusic | 基于 SwiftUI 的多源音乐聚合播放器 | `2.3.0` | iOS 14.0 |
 | Kumone | 原生 NetEase Cloud Music iOS 客户端（雲の音） | `0.4.2` | iOS 16.0 |
+| lara-f2 | Profile-driven customization toolbox for sideloaded iPhones | `2.0.4` | iOS 16.0 |
 | LightNovelShelf | 轻书架官方 Flutter 客户端 | `1.13.3` | iOS 15.0 |
 | LiLite | 轻盈顺滑的第三方BiliBili客户端 | `1.0.80` | iOS 17.0 |
 | LinuxRunner | Run ARM64 Linux apps and desktops on iOS | `1.0.1` | iOS 15.0 |
@@ -121,7 +124,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.2.2` | iOS 17.0 |
 | MoviePilotLite | MoviePilot 移动端，基于 Flutter 实现 | `1.3.3` | iOS 15.0 |
 | Musly | Free Navidrome client & Subsonic music player | `2.1.0` | iOS 15.0 |
-| MyDouyin | 开源原生十合一视频、直播、小说与有声书客户端 | `0.4.23` | iOS 17.0 |
+| MyDouyin | 开源原生十合一视频、直播、小说与有声书客户端 | `0.4.24` | iOS 17.0 |
 | NeoFreeBird | Modified Twitter with classic branding and QoL tweaks | `12.53` | iOS 15.0 |
 | NusaNX | Convert Switch game containers into native iOS/iPadOS apps on device | `NusaNX-0.5.1` | iOS 15.0 |
 | Nuvio | Open-source media client for your own sources | `1.0.1` | iOS 16.1 |

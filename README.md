@@ -42,7 +42,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Animeko | 一站式弹幕追番平台 | `6.5.1` | iOS 14.0 |
 | Antunes | 聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端 | `5.7` | iOS 16.0 |
 | Apollo for Reddit | Apollo-Reborn build with Liquid Glass patch | `4.3.0` | iOS 15.0 |
-| APP | iOS 应用下载与签名工具 | `3.3.8` | iOS 16.4 |
+| APP | iOS 应用下载与签名工具 | `3.3.9` | iOS 16.4 |
 | Applesauce | A playful emulator for iOS | `0.4.2` | iOS 15.0 |
 | ARMSX2 | PlayStation 2 emulator for ARM64 | `2.6.1` | iOS 17.0 |
 | Asspp | The ultimate multi-region App Store manager | `4.2.0` | iOS 17.0 |
@@ -55,7 +55,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Breeze | 使用 Flutter 开发的插件化漫画阅读器 | `3.1.5` | iOS 15.0 |
 | Camlo | 开幕 · 零门槛「滑动解锁变身 + 动态锁屏」壁纸工坊 | `1.3.5` | iOS 26.0 |
 | CarCanvas | Custom CarPlay wallpapers | `3.0.4` | iOS 16.0 |
-| CarWithin | 在 iPhone 上运行并操作 CarPlay | `1.4.1` | iOS 16.0 |
+| CarWithin | 在 iPhone 上运行并操作 CarPlay | `1.5.0` | iOS 16.0 |
 | Chance | Imageboard browser for iOS and Android | `1.2.9` | iOS 15.0 |
 | cilicili | 使用 SwiftUI 开发的BiliBili第三方客户端 | `2.3.2` | iOS 26.1 |
 | Cloudn | 网盘分享与短视频高速解析下载 | `1.4.2` | iOS 17.0 |
@@ -75,7 +75,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | ePhone | Run virtual phones on your iPhone or iPad | `2.2.10` | iOS 15.0 |
 | Erosion-CN | iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱 | `1.0.19` | iOS 26.0 |
 | EscapeOS | On-device file browser and backup tool for another app's Data container | `0.3.2` | iOS 26.0 |
-| Facet | Customize Apple Wallet card faces, app icons and iOS system features | `0.4.9` | iOS 16.0 |
+| Facet | Customize Apple Wallet card faces, app icons and iOS system features | `0.4.12` | iOS 16.0 |
 | Fathom | x86-64 PC emulator for iOS | `1.0.0` | iOS 18.0 |
 | Feather | On-device signing application | `2.10.1` | iOS 16.0 |
 | Fladder | A cross-platform Jellyfin frontend built on Flutter | `0.12.1` | iOS 15.0 |
@@ -83,21 +83,21 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Getipa | 轻量版 iOS IPA 商店客户端 | `1.5.9` | iOS 16.0 |
 | Ghost Remote | Open terminals on your other iGhostVT devices | `1.7.8` | iOS 15.0 |
 | GlobalRefresh | 基于 iOS 画中画的悬浮窗高刷辅助工具 | `1.1.3` | iOS 15.0 |
-| GuoDuo | 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad | `2.3` | iOS 18.4 |
+| GuoDuo | 原生 SwiftUI 红果短剧客户端，适配折叠屏与 iPad | `2.4` | iOS 18.4 |
 | Hackers | A native Hacker News reader for iPhone and iPad | `5.7.0` | iOS 26.0 |
 | HDmanager | Hotd0g-powered app data manager and cleaner for iOS 16+ | `0.7.3` | iOS 16.0 |
 | HermesEnabler | Enable Hermès Watch Faces on any Apple Watch | `1.0` | iOS 17.0 |
 | HGhubX | 按需接入第三方插件与站点订阅的纯壳视频客户端 | `3.10.4` | iOS 15.0 |
 | Husk | Android app launcher for iOS | `3.5.1` | iOS 16.4 |
 | iBuilder | Switch games, built on your iPhone | `0.2.8` | iOS 26.0 |
-| iDeck | Steam Big Picture on iPhone and iPad | `0.1.3` | iOS 26.0 |
+| iDeck | Steam Big Picture on iPhone and iPad | `0.2.0` | iOS 26.0 |
 | iPadn | 下载 App Store 的历史版本与已下架应用 | `2.3.5` | iOS 17.0 |
 | iRAM+ | Enable Increased Memory Limit for sideloaded apps on device | `1.3.2` | iOS 16.0 |
 | iReloc | 面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具 | `1.1.0` | iOS 16.0 |
 | Iridium | Experimental Windows-game runtime for iPhone and iPad | `0.2.0` | iOS 18.0 |
 | iTorrent | Torrent client for iOS | `2.3.0-1` | iOS 16.0 |
 | i短剧 | 免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 | `1.0.39` | iOS 16.0 |
-| Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.32.2` | iOS 15.0 |
+| Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.33.0` | iOS 15.0 |
 | Jerkgram | An unofficial Telegram client for iOS | `13.5` | iOS 15.0 |
 | Kazumi | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 Flutter 实现。 | `2.5.2` | iOS 13.0 |
 | Kazumi-Swift | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。 | `3.2.3` | iOS 26.0 |
@@ -124,10 +124,10 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.2.2` | iOS 17.0 |
 | MoviePilotLite | MoviePilot 移动端，基于 Flutter 实现 | `1.3.3` | iOS 15.0 |
 | Musly | Free Navidrome client & Subsonic music player | `2.1.0` | iOS 15.0 |
-| MyDouyin | 开源原生十合一视频、直播、小说与有声书客户端 | `0.4.24` | iOS 17.0 |
+| MyDouyin | 开源原生十合一视频、直播、小说与有声书客户端 | `0.4.25` | iOS 17.0 |
 | NeoFreeBird | Modified Twitter with classic branding and QoL tweaks | `12.53` | iOS 15.0 |
 | NusaNX | Convert Switch game containers into native iOS/iPadOS apps on device | `NusaNX-0.5.1` | iOS 15.0 |
-| Nuvio | Open-source media client for your own sources | `1.0.1` | iOS 16.1 |
+| Nuvio | Open-source media client for your own sources | `1.1.0` | iOS 16.1 |
 | Opaline | YouTube client for iOS 12+ | `1.13.0` | iOS 12.0 |
 | Open Screen Sharing | Remote desktop client optimized for Mac screen sharing | `1.1.1` | iOS 15.0 |
 | OpenParsec | Open Parsec client for iOS/iPadOS | `2.1.0` | iOS 14.0 |
@@ -170,7 +170,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | UTM | Virtual machines for iOS | `5.0.9-2` | iOS 14.0 |
 | VeneraNext | 跨平台漫画阅读器 | `1.21.0` | iOS 14.0 |
 | VRCM | Bring your VRChat social life to your phone | `1.1.7` | iOS 15.3 |
-| WCLab | 在 iPhone 上开关微信灰度实验 | `2.0.5` | iOS 16.0 |
+| WCLab | 在 iPhone 上开关微信灰度实验 | `2.0.6` | iOS 16.0 |
 | WQ Files | File manager for iOS 26 and 27 (worse_query) | `0.9.95` | iOS 26.0 |
 | WQGuard | iOS 沙盒越权检测与侧载 IPA 审查工具 | `1.4.2` | iOS 16.0 |
 | WQManager | 无需越狱的 App 数据备份与缓存清理工具 | `0.7.3` | iOS 26.0 |

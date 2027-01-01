@@ -26,7 +26,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 已配置的 GitHub Releases 仓库同步而变化。
 
 <!-- BEGIN GENERATED APP LIST -->
-当前源收录 **152** 个应用；版本信息来自 AltGallery 与已配置的 GitHub Releases 仓库。
+当前源收录 **156** 个应用；版本信息来自 AltGallery 与已配置的 GitHub Releases 仓库。
 
 | 应用 | 简介 | 当前版本 | 最低系统 |
 | --- | --- | --- | --- |
@@ -42,9 +42,9 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Animeko | 一站式弹幕追番平台 | `6.5.1` | iOS 14.0 |
 | Antunes | 聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端 | `5.8` | iOS 16.0 |
 | Apollo for Reddit | Apollo-Reborn build with Liquid Glass patch | `4.3.1` | iOS 15.0 |
-| APP | iOS 应用下载与签名工具 | `3.3.9` | iOS 16.4 |
+| APP | iOS 应用下载与签名工具 | `3.4.0` | iOS 16.4 |
 | Applesauce | A playful emulator for iOS | `0.4.2` | iOS 15.0 |
-| ARMSX2 | PlayStation 2 emulator for ARM64 | `2.6.1` | iOS 17.0 |
+| ARMSX2 | PlayStation 2 emulator for ARM64 | `2.7.0` | iOS 17.0 |
 | Asspp | The ultimate multi-region App Store manager | `4.2.0` | iOS 17.0 |
 | Awe | 适配 iPhone Duo 与普通 iPhone 的抖音第三方客户端 | `1.1.2` | iOS 26.0 |
 | Beans Music | 使用 SwiftUI 开发的多平台音乐播放器 | `1.6.6` | iOS 15.0 |
@@ -60,6 +60,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | cilicili | 使用 SwiftUI 开发的BiliBili第三方客户端 | `2.3.2` | iOS 26.1 |
 | Cloudn | 网盘分享与短视频高速解析下载 | `1.4.2` | iOS 17.0 |
 | CoolapkDesktop | 非官方酷安第三方客户端 | `1.52.0` | iOS 14.0 |
+| Cyanide | iOS 27 tweaks and system tools | `2.0.13` | iOS 27.0 |
 | D2R Mobile | Play Diablo II: Resurrected on iPhone and iPad | `1.0` | iOS 26.0 |
 | Dartotsu | Multiplatform anime and manga tracking client | `1.2.2` | iOS 15.0 |
 | DLiPA | Download, install and share App Store IPAs | `1.4` | iOS 13.0 |
@@ -97,10 +98,10 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Iridium | Experimental Windows-game runtime for iPhone and iPad | `0.2.0` | iOS 18.0 |
 | iTorrent | Torrent client for iOS | `2.3.0-1` | iOS 16.0 |
 | i短剧 | 免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 | `1.0.39` | iOS 16.0 |
-| Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.33.0` | iOS 15.0 |
+| Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.36.0` | iOS 15.0 |
 | Jerkgram | An unofficial Telegram client for iOS | `13.5` | iOS 15.0 |
 | Kazumi | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 Flutter 实现。 | `2.5.2` | iOS 13.0 |
-| Kazumi-Swift | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。 | `3.2.3` | iOS 26.0 |
+| Kazumi-Swift | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。 | `3.2.4` | iOS 26.0 |
 | KMusic | 基于 SwiftUI 的多源音乐聚合播放器 | `2.3.0` | iOS 14.0 |
 | Kumone | 原生 NetEase Cloud Music iOS 客户端（雲の音） | `0.4.2` | iOS 16.0 |
 | lara-f2 | Profile-driven customization toolbox for sideloaded iPhones | `2.0.4` | iOS 16.0 |
@@ -118,6 +119,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Melee-PC | Native port of Super Smash Bros. Melee | `0.5.0` | iOS 14.0 |
 | MeloX | 使用 SwiftUI 开发的网易云音乐第三方客户端 | `1.6.1` | iOS 26.0 |
 | MetricMeasurement | CocoaTop-inspired iOS process monitor | `0.1.0` | iOS 26.0 |
+| MicDrop | Stream PC audio to your iPhone and use it as a wireless microphone | `0.1.10` | iOS 17.0 |
 | MiniWatts | Battery, charging and thermal instrument | `1.9.0` | iOS 17.0 |
 | Mori | Client-side media downloader for 16 platforms | `4.10.1` | iOS 14.0 |
 | Mornye | Hi-res music player with downloads | `5.6.7` | iOS 16.0 |
@@ -161,8 +163,10 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Stats | Your Mac's activity, at a glance | `0.3.18` | iOS 17.0 |
 | StikDebug | On-device JIT enabler and device toolbox. | `3.4.0` | iOS 17.4 |
 | Swift C001APK | 原生 iOS SwiftUI 酷安客户端 | `3.0.0` | iOS 26.0 |
+| Swiftlili | 非官方哔哩哔哩原生客户端 | `2.2.5` | iOS 16.0 |
 | Swipt | The universal iOS automation platform | `0.1.0` | iOS 16.4 |
 | TDrive | Turn your private Telegram storage into a cloud drive | `3.1.9` | iOS 16.0 |
+| Tether | Hotspot traffic that leaves as the iPhone's own | `1.19.0` | iOS 26.0 |
 | TiebaPure | 基于 SwiftUI 的第三方百度贴吧客户端 | `1.5.1` | iOS 16.4 |
 | Tsumiru | Native manga & manhwa reader for Suwayomi-Server | `1.8.1` | iOS 14.0 |
 | TwinDesk | Use your iPhone and your computers as one desk | `3.6.5` | iOS 16.0 |

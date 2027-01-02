@@ -60,7 +60,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | cilicili | 使用 SwiftUI 开发的BiliBili第三方客户端 | `2.3.2` | iOS 26.1 |
 | Cloudn | 网盘分享与短视频高速解析下载 | `1.4.2` | iOS 17.0 |
 | CoolapkDesktop | 非官方酷安第三方客户端 | `1.52.0` | iOS 14.0 |
-| Cyanide | iOS 27 tweaks and system tools | `2.0.13` | iOS 27.0 |
+| Cyanide | iOS 27 tweaks and system tools | `2.0.14` | iOS 27.0 |
 | D2R Mobile | Play Diablo II: Resurrected on iPhone and iPad | `1.0` | iOS 26.0 |
 | Dartotsu | Multiplatform anime and manga tracking client | `1.2.2` | iOS 15.0 |
 | DLiPA | Download, install and share App Store IPAs | `1.4` | iOS 13.0 |
@@ -73,7 +73,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Dylix | iPhone / iPad 上的 AI 插件开发工作台 | `1.1.4` | iOS 15.0 |
 | EhPanda | An unofficial E-Hentai App for iOS built with SwiftUI & TCA | `3.1.0` | iOS 27.0 |
 | EmuPC | Play the Windows games you own | `2.1.4` | iOS 17.0 |
-| ePhone | Run virtual phones on your iPhone or iPad | `2.2.11` | iOS 15.0 |
+| ePhone | Run virtual phones on your iPhone or iPad | `2.2.17` | iOS 15.0 |
 | Erosion-CN | iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱 | `1.0.19` | iOS 26.0 |
 | EscapeOS | On-device file browser and backup tool for another app's Data container | `0.3.2` | iOS 26.0 |
 | Facet | Customize Apple Wallet card faces, app icons and iOS system features | `0.4.12` | iOS 16.0 |
@@ -126,7 +126,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | MoviePilot | MoviePilot 的 iOS 原生客户端 | `2.2.3` | iOS 17.0 |
 | MoviePilotLite | MoviePilot 移动端，基于 Flutter 实现 | `1.3.3` | iOS 15.0 |
 | Musly | Free Navidrome client & Subsonic music player | `2.1.0` | iOS 15.0 |
-| MyDouyin | 开源原生十合一视频、直播、小说与有声书客户端 | `0.4.26` | iOS 17.0 |
+| MyDouyin | 开源原生十合一视频、直播、小说与有声书客户端 | `0.4.27` | iOS 17.0 |
 | NeoFreeBird | Modified Twitter with classic branding and QoL tweaks | `12.53` | iOS 15.0 |
 | NusaNX | Convert Switch game containers into native iOS/iPadOS apps on device | `NusaNX-0.5.1` | iOS 15.0 |
 | Nuvio | Open-source media client for your own sources | `1.1.0` | iOS 16.1 |
@@ -167,7 +167,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Swipt | The universal iOS automation platform | `0.1.0` | iOS 16.4 |
 | TDrive | Turn your private Telegram storage into a cloud drive | `3.1.9` | iOS 16.0 |
 | Tether | Hotspot traffic that leaves as the iPhone's own | `1.19.0` | iOS 26.0 |
-| TiebaPure | 基于 SwiftUI 的第三方百度贴吧客户端 | `1.5.1` | iOS 16.4 |
+| TiebaPure | 基于 SwiftUI 的第三方百度贴吧客户端 | `1.5.2` | iOS 16.4 |
 | Tsumiru | Native manga & manhwa reader for Suwayomi-Server | `1.8.1` | iOS 14.0 |
 | TwinDesk | Use your iPhone and your computers as one desk | `3.6.5` | iOS 16.0 |
 | Unbound | A client modification for Discord on mobile. | `355.0_1.13.2` | iOS 16.0 |

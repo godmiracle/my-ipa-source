@@ -39,7 +39,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | AniBaka | 跨平台番剧聚合、媒体播放与弹幕客户端 | `5.3.1` | iOS 13.0 |
 | AniCh | 支持超分辨率的在线动漫弹幕播放器 | `1.5.32` | iOS 12.0 |
 | AnimeFlow | 跨平台动漫视频播放器，支持多数据源、实时 4K 超分辨率与弹幕 | `2.8.2` | iOS 15.0 |
-| Animeko | 一站式弹幕追番平台 | `6.5.1` | iOS 14.0 |
+| Animeko | 一站式弹幕追番平台 | `6.5.2` | iOS 14.0 |
 | Antunes | 聚合网易云、QQ、酷狗、汽水与波点音乐的 iOS / Android 客户端 | `5.8` | iOS 16.0 |
 | Apollo for Reddit | Apollo-Reborn build with Liquid Glass patch | `4.3.1` | iOS 15.0 |
 | APP | iOS 应用下载与签名工具 | `3.4.0` | iOS 16.4 |
@@ -73,7 +73,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Dylix | iPhone / iPad 上的 AI 插件开发工作台 | `1.1.4` | iOS 15.0 |
 | EhPanda | An unofficial E-Hentai App for iOS built with SwiftUI & TCA | `3.1.0` | iOS 27.0 |
 | EmuPC | Play the Windows games you own | `2.1.4` | iOS 17.0 |
-| ePhone | Run virtual phones on your iPhone or iPad | `2.2.17` | iOS 15.0 |
+| ePhone | Run virtual phones on your iPhone or iPad | `2.2.18` | iOS 15.0 |
 | Erosion-CN | iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱 | `1.0.19` | iOS 26.0 |
 | EscapeOS | On-device file browser and backup tool for another app's Data container | `0.3.2` | iOS 26.0 |
 | Facet | Customize Apple Wallet card faces, app icons and iOS system features | `0.4.12` | iOS 16.0 |
@@ -98,7 +98,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | Iridium | Experimental Windows-game runtime for iPhone and iPad | `0.2.0` | iOS 18.0 |
 | iTorrent | Torrent client for iOS | `2.3.0-1` | iOS 16.0 |
 | i短剧 | 免费开源的多源短剧/视频/漫画/Telegram 聚合播放器 | `1.0.39` | iOS 16.0 |
-| Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.36.0` | iOS 15.0 |
+| Jellume | Jellyfin 和 Emby 媒体库客户端 | `1.38.0` | iOS 15.0 |
 | Jerkgram | An unofficial Telegram client for iOS | `13.5` | iOS 15.0 |
 | Kazumi | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 Flutter 实现。 | `2.5.2` | iOS 13.0 |
 | Kazumi-Swift | 基于自定义规则的番剧采集APP，支持流媒体在线观看、弹幕与实时超分辨率，使用 SwiftUI 实现。 | `3.2.4` | iOS 26.0 |
@@ -142,7 +142,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | PixAP | 专为 iPhone 和 iPad 打造的原生 Pixiv 客户端 | `3.0.4` | iOS 26.0 |
 | Pixiv-SwiftUI | 基于 SwiftUI 的 Pixiv 第三方客户端 | `0.17.2` | iOS 17.0 |
 | Playport | PC games on your iPhone. Natively, no streaming. | `0.5.0` | iOS 26.0 |
-| Polaris | Open-source app & sideload radar for iOS | `0.8.0` | iOS 16.0 |
+| Polaris | Open-source app & sideload radar for iOS | `0.8.1` | iOS 16.0 |
 | PSX3IOS | PlayStation 3 emulator for iPhone and iPad | `0.2.7-beta` | iOS 15.0 |
 | PureLive | 基于 Flutter 的开源多平台直播聚合播放器 | `3.1.19` | iOS 15.6 |
 | qBitControl | Remote client for qBittorrent | `1.4.1` | iOS 16.0 |

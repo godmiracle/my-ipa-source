@@ -54,6 +54,21 @@
         "includePrereleases": false,
         "stripTagPrefix": "v"
       }
+    },
+    {
+      "name": "iOSmony",
+      "bundleIdentifier": "moe.n4tsu.droidmony.ios",
+      "developerName": "ZONGRUICHD-Rd",
+      "subtitle": "在 iPhone 上通过虚拟机运行 HarmonyOS 7",
+      "localizedDescription": "iOSmony 通过 Linux 虚拟机在 iPhone 上运行 HarmonyOS 7。应用仍处于早期阶段，首次使用需要下载系统固件，运行时需要启用 JIT，推荐使用 LiveContainer-Ultimate。",
+      "iconURL": "https://raw.githubusercontent.com/ZONGRUICHD-Rd/iOSmony/main/ios/App/icon.png",
+      "minOSVersion": "16.0",
+      "github": {
+        "repo": "ZONGRUICHD-Rd/iOSmony",
+        "assetPattern": "^(?:iOSmony|iDroidmony)-.*-unsigned\\.ipa$",
+        "includePrereleases": false,
+        "stripTagPrefix": "v"
+      }
     }
   ]
 }

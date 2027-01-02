@@ -26,7 +26,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 已配置的 GitHub Releases 仓库同步而变化。
 
 <!-- BEGIN GENERATED APP LIST -->
-当前源收录 **156** 个应用；版本信息来自 AltGallery 与已配置的 GitHub Releases 仓库。
+当前源收录 **157** 个应用；版本信息来自 AltGallery 与已配置的 GitHub Releases 仓库。
 
 | 应用 | 简介 | 当前版本 | 最低系统 |
 | --- | --- | --- | --- |
@@ -186,6 +186,7 @@ livecontainer://source?url=https%3A%2F%2Fraw.githubusercontent.com%2Fgodmiracle%
 | 小浣熊阅读 | 搜书快一点，读书舒服一点 | `0.1.30` | iOS 15.0 |
 | 红果独立版 | 在 iPhone 上发现好剧，随时接着看 | `0.2.2` | iOS 17.0 |
 | HaKa Comic | 第三方哗咔漫画跨平台客户端 | `1.2.10` | iOS 13.0 |
+| iOSmony | 在 iPhone 上通过虚拟机运行 HarmonyOS 7 | `0.2.3` | iOS 16.0 |
 <!-- END GENERATED APP LIST -->
 
 ## 添加其他应用

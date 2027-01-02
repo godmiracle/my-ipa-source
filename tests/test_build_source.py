@@ -99,6 +99,41 @@ class BuildSourceTests(unittest.TestCase):
 
         self.assertEqual(result["versions"][0]["version"], "nightly-20260910")
 
+    def test_iosmony_config_matches_current_and_previous_stable_asset_names(self):
+        definitions = build_source.load_github_release_definitions(
+            build_source.ROOT / "apps/github-releases.json"
+        )
+        definition = next(
+            app for app in definitions if app["github"]["repo"] == "ZONGRUICHD-Rd/iOSmony"
+        )
+        releases = [
+            {
+                "tag_name": "v0.2.4-test1",
+                "published_at": "2027-01-03T00:00:00Z",
+                "prerelease": True,
+                "assets": [{"name": "iOSmony-0.2.4-test1-unsigned.ipa"}],
+            },
+            {
+                "tag_name": "v0.2.3",
+                "published_at": "2027-01-02T00:00:00Z",
+                "prerelease": False,
+                "assets": [{"name": "iOSmony-0.2.3-unsigned.ipa"}],
+            },
+            {
+                "tag_name": "v0.2.2",
+                "published_at": "2027-01-01T00:00:00Z",
+                "prerelease": False,
+                "assets": [{"name": "iDroidmony-0.2.2-unsigned.ipa"}],
+            },
+        ]
+
+        candidates = build_source.matching_github_release_assets(definition, releases)
+
+        self.assertEqual(
+            [release["tag_name"] for release, _ in candidates],
+            ["v0.2.3", "v0.2.2"],
+        )
+
     def test_extra_app_replaces_same_bundle_identifier(self):
         upstream = [
             {
